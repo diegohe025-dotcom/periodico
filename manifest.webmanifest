@@ -1,1 +1,26 @@
-{"background_color":"#f8fafc","description":"Diez noticias cada día explicadas para ti: Colmenar Viejo, España, el mundo, ciencia, naturaleza y curiosidades.","display":"standalone","icons":[{"purpose":"any","sizes":"any","src":"icon.svg","type":"image/svg+xml"},{"purpose":"maskable","sizes":"any","src":"icon.svg","type":"image/svg+xml"}],"lang":"es","name":"Mi periódico","orientation":"portrait","scope":"./","short_name":"Mi periódico","start_url":"./index.html","theme_color":"#1d4ed8"}
+{
+  "background_color": "#fff7e8",
+  "description": "Diez noticias cada día explicadas para ti: Colmenar Viejo, España, el mundo, ciencia, naturaleza y curiosidades.",
+  "display": "standalone",
+  "icons": [
+    {
+      "purpose": "any",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    },
+    {
+      "purpose": "maskable",
+      "sizes": "any",
+      "src": "icon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "lang": "es",
+  "name": "Mi periódico",
+  "orientation": "portrait",
+  "scope": "./",
+  "short_name": "Mi periódico",
+  "start_url": "./index.html",
+  "theme_color": "#4338ca"
+}

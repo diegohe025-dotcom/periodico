@@ -1,1 +1,262 @@
-{"editions":[{"date":"2026-12-27","quiz":[{"answer":1,"explanation":"Mide 1.769 metros, desde la rotonda de los Canteros hasta El Portachuelo.","options":["769 metros","1.769 metros","7.690 metros"],"question":"¿Cuánto mide el nuevo carril bici de la Circunvalación de Colmenar Viejo?"},{"answer":1,"explanation":"Van a retirar una bomba averiada de uno de los dos circuitos que mantienen la temperatura adecuada en la estación.","options":["Para hacer fotos de la Tierra","Para reparar una bomba del sistema de refrigeración","Para instalar un telescopio nuevo"],"question":"¿Por qué salen hoy dos astronautas de la Estación Espacial Internacional?"},{"answer":0,"explanation":"Son 200 metros en el puerto de Barcelona, y se celebra cada 25 de diciembre desde hace más de un siglo.","options":["200 metros","1 kilómetro","50 metros"],"question":"¿Qué distancia se nada en la Copa Nadal de Barcelona?"}],"stories":[{"id":"carril-bici-circunvalacion","section":"Cerca de ti","source":{"name":"Ayuntamiento de Colmenar Viejo","url":"https://colmenarviejo.com/comunicacion/noticias/las-obras-del-carril-bici-y-los-accesos-peatonales-de-la-circunvalacion-encaran-su-recta-final"},"text":"El Ayuntamiento anunció el 22 de diciembre que las obras del carril bici y de los accesos peatonales de la avenida de la Circunvalación están en su recta final. El recorrido mide 1.769 metros, va desde la rotonda de los Canteros hasta el centro comercial El Portachuelo e incluye aceras renovadas, una pasarela sobre la calle del Romero y rampas para que sea más accesible. Cuando terminen las obras, se reparará el asfaltado de la avenida cuando no llueva ni hiele.","title":"El nuevo carril bici de la Circunvalación está casi listo","why":"El objetivo es que sea más fácil y seguro moverse a pie o en bicicleta entre barrios y llegar a tiendas, instalaciones deportivas y zonas verdes.","word":{"definition":"Que se puede usar en los dos sentidos; en este carril, las bicis podrán ir y volver por el mismo carril.","term":"bidireccional"}},{"id":"linea-6-metro-automatica","section":"Cerca de ti","source":{"name":"Madrid Press","url":"https://madridpress.com/art/352754/la-linea-6-de-metro-cierra-hasta-el-4-de-enero-entre-ciudad-universitaria-y-plaza-eliptica"},"text":"Desde el sábado 26 de diciembre hasta el 4 de enero, los trenes de la línea 6 de Metro de Madrid no circulan entre Ciudad Universitaria y Plaza Elíptica. El corte sirve para seguir probando los trenes de conducción automática, terminar las puertas de andén y hacer mejoras en la estación de Carpetana. Mientras tanto hay autobuses especiales gratuitos, con una frecuencia de paso de entre 3 y 6 minutos. La línea automatizada está prevista para entrar en servicio en el primer trimestre de 2027.","title":"La línea 6 de Metro para unos días para probar trenes sin conductor","why":"Si tu familia va a Madrid en Navidad, hay que contar con el autobús en ese tramo; además, será la primera línea automatizada del Metro madrileño.","word":{"definition":"Puertas de cristal en el borde del andén que solo se abren cuando el tren está parado y alineado con ellas.","term":"puertas de andén"}},{"id":"rey-ronda-consultas","section":"España","source":{"name":"En Onda (con EFE y COPE)","url":"https://enonda.es/2026/12/27/rey-ronda-consultas-investidura-feijoo-zarzuela-27-diciembre-2026/"},"text":"El lunes 28 y el martes 29 de diciembre, Felipe VI celebrará en el Palacio de la Zarzuela la ronda de consultas con representantes de los grupos políticos. Es el paso que marca la Constitución para proponer un candidato a la Presidencia del Gobierno tras las elecciones generales del 29 de noviembre. El lunes pasarán seis formaciones y el martes cerrarán Vox, el PSOE y el PP. Cinco formaciones han decidido no acudir a la cita.","title":"El Rey escucha a los partidos antes de proponer presidente del Gobierno","why":"Es el paso necesario antes de que el Congreso vote la investidura y España tenga un nuevo presidente del Gobierno.","word":{"definition":"Votación en el Congreso en la que los diputados deciden si el candidato propuesto puede ser presidente del Gobierno.","term":"investidura"}},{"id":"frente-frio-domingo","section":"España","source":{"name":"Ecoticias, con datos de la AEMET","url":"https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet"},"text":"Hoy domingo, un frente frío hará bajar las temperaturas máximas en la Península y Baleares, sobre todo en el interior de la mitad norte, según la AEMET. Habrá lluvias en el Cantábrico, el alto Ebro y el norte de Galicia, y por la tarde podrían llegar chubascos al nordeste de Cataluña y a Baleares. La cota de nieve se situará entre los 1.100 y los 1.400 metros y habrá heladas débiles en ambas mesetas.","title":"Llega un frente frío, con nieve en las montañas del norte","why":"Es día de vuelta a casa para muchas familias tras Navidad, así que conviene abrigarse y revisar el tiempo y las carreteras si se viaja, especialmente por zonas de montaña.","word":{"definition":"Altura a partir de la cual las precipitaciones caen en forma de nieve en vez de lluvia.","term":"cota de nieve"}},{"id":"ucrania-fin-tregua","section":"Mundo","source":{"name":"Reuters","url":"https://www.reuters.com/es/mundo/AGYDLUMESFOMNHV4YFJM25MOPI-2026-12-26/"},"text":"Poco después de terminar una tregua navideña de 48 horas, Rusia atacó Kiev con misiles y drones durante la noche del viernes al sábado. Las autoridades ucranianas informaron de una persona muerta, 13 heridas y cortes de electricidad en algunas zonas de la capital. Ambos países se acusaron mutuamente de haber incumplido la tregua. Están previstas nuevas pausas del 31 de diciembre al 2 de enero y del 6 al 8 de enero.","title":"La pausa de Navidad termina y Kiev vuelve a quedarse sin luz en algunas zonas","why":"La tregua había dado un breve respiro a la población, pero su final muestra que la guerra continúa y que los ataques contra la electricidad, la calefacción y el agua afectan directamente a la vida diaria de las familias.","word":{"definition":"Acuerdo para dejar de combatir durante un tiempo determinado, aunque la guerra todavía no haya terminado.","term":"alto el fuego"}},{"id":"serbia-elecciones","section":"Mundo","source":{"name":"Reuters","url":"https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"},"text":"Este domingo, Serbia elige a su próximo presidente entre tres candidatos: Radomir Saicic, Ivica Dacic y Bogoljub Karic. Saicic, profesor de Química de 65 años, cuenta con el apoyo del movimiento estudiantil que ganó ampliamente las elecciones parlamentarias del 25 de octubre y parte como favorito. El antiguo presidente Aleksandar Vucic dimitió en septiembre y su partido ha decidido boicotear esta votación. En Serbia el presidente tiene un papel principalmente ceremonial: la mayor parte del poder la tiene el Gobierno.","title":"Serbia vota para elegir presidente tras un año de grandes cambios","why":"La votación permite comprobar si el movimiento impulsado por estudiantes mantiene el apoyo ciudadano después de ganar las elecciones parlamentarias.","word":{"definition":"Negarse a participar en algo, como unas elecciones, para mostrar desacuerdo.","term":"boicotear"}},{"id":"caminata-espacial-iss","section":"Ciencia y tecnología","source":{"name":"NASA","url":"https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"},"text":"La NASA dio luz verde a una caminata espacial prevista para hoy domingo a las 13:30, hora de España peninsular. Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, intentarán retirar una bomba averiada de uno de los dos circuitos externos que ayudan a mantener una temperatura adecuada en la Estación Espacial Internacional. Ese circuito dejó de funcionar el 21 de diciembre, pero la tripulación está a salvo y el otro circuito funciona con normalidad. Si les queda tiempo, instalarán la bomba de repuesto.","title":"Dos astronautas salen hoy al espacio para reparar la «nevera» de la estación","why":"Tener dos circuitos de refrigeración ofrece un sistema de reserva: si uno falla, el otro puede seguir protegiendo los equipos y a la tripulación.","word":{"definition":"Tener un sistema de reserva preparado para funcionar si el principal se avería.","term":"redundancia"}},{"id":"lewisuchus-argentina","section":"Naturaleza y animales","source":{"name":"Argentina.gob.ar / CONICET","url":"https://www.argentina.gob.ar/noticias/confirman-un-hallazgo-clave-sobre-el-origen-de-los-dinosaurios-en-el-parque-nacional"},"text":"Científicos del CONICET encontraron en el Parque Nacional Talampaya, en Argentina, fósiles muy bien conservados de Lewisuchus admixtus, un animal que vivió hace unos 236 millones de años. Gracias a esos restos pudieron reconstruir casi todo su esqueleto, incluido el primer cráneo completo y la primera mano conocida de un precursor de los dinosaurios. Medía apenas un metro, era un pequeño depredador rápido y vivió entre 3 y 6 millones de años antes de que aparecieran los primeros dinosaurios. Es el pariente más cercano de los dinosaurios conocido hasta ahora.","title":"Un primo de los dinosaurios aparece casi entero en Argentina","why":"Es como encontrar una pieza que faltaba en un puzle gigante: ayuda a entender cómo eran los animales justo antes de que surgieran los dinosaurios.","word":{"definition":"Algo o alguien que aparece antes que otra cosa y anuncia o prepara su llegada.","term":"precursor"}},{"id":"copa-nadal","section":"Cultura y deporte","source":{"name":"AS","url":"https://as.com/masdeporte/polideportivo/guillem-pujol-suda-para-revalidar-titulo-y-laura-rodriguez-arrasa-en-la-copa-nadal-f202612-n/"},"text":"El 25 de diciembre se celebró en el puerto de Barcelona la 117.ª edición de la Copa Nadal, la travesía de natación en aguas abiertas más antigua de España, sobre un recorrido de 200 metros. Guillem Pujol ganó en 2 minutos y 17 segundos y sumó su decimotercera victoria consecutiva. Laura Rodríguez venció en la categoría femenina con 2 minutos y 22 segundos y consiguió su séptimo triunfo. Participaron 414 nadadores, de los cuales 162 fueron mujeres.","title":"Navidad en el agua: dos campeones repiten en la Copa Nadal","why":"No es solo una carrera: es una tradición navideña con más de un siglo de historia en la que compiten deportistas de élite junto a cientos de aficionados.","word":{"definition":"Nadar en el mar, un lago o un río, en lugar de hacerlo en una piscina, sin calles ni paredes para impulsarse.","term":"aguas abiertas"}},{"id":"lluvia-meteoros-nueva","section":"Curiosidad","source":{"name":"Central Bureau for Astronomical Telegrams (IAU)","url":"https://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005796.txt"},"text":"Entre el 17 y el 19 de diciembre, 56 estaciones de cámaras repartidas por siete países registraron 17 meteoros de una lluvia nueva, llamada provisionalmente M2026-Y6. Parecen venir de la constelación de Pegaso y están relacionados con restos del cometa 289P/Blanpain, probablemente expulsados hacia 1830. En los datos de 2019 a 2025 no se había encontrado ningún meteoro de esta lluvia. Los astrónomos señalaron que podría haber más actividad alrededor del 28 de diciembre, aunque no pueden predecir cuántos meteoros se verán.","title":"Descubren una lluvia de estrellas fugaces que no se había visto antes","why":"El polvo que produce estas estrellas fugaces lleva casi dos siglos viajando por el espacio. Es una buena ocasión para mirar el cielo, aunque puede verse algún meteoro o puede no verse ninguno.","word":{"definition":"Destello de luz que se produce cuando un pequeño fragmento de roca o polvo espacial entra en la atmósfera y se calienta. Lo llamamos «estrella fugaz», aunque no es una estrella.","term":"meteoro"}}],"think":"La línea 6 de Metro tendrá trenes sin conductor. ¿Te daría confianza viajar en un tren que se conduce solo? ¿Qué ventajas y qué problemas se te ocurren?"}]}
+{
+  "editions": [
+    {
+      "date": "2026-12-27",
+      "quiz": [
+        {
+          "answer": 1,
+          "explanation": "Mide 1.769 metros, desde la rotonda de los Canteros hasta El Portachuelo.",
+          "options": [
+            "769 metros",
+            "1.769 metros",
+            "7.690 metros"
+          ],
+          "question": "¿Cuánto mide el nuevo carril bici de la Circunvalación de Colmenar Viejo?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Van a retirar una bomba averiada de uno de los dos circuitos que mantienen la temperatura adecuada en la estación.",
+          "options": [
+            "Para hacer fotos de la Tierra",
+            "Para reparar una bomba del sistema de refrigeración",
+            "Para instalar un telescopio nuevo"
+          ],
+          "question": "¿Por qué salen hoy dos astronautas de la Estación Espacial Internacional?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Son 200 metros en el puerto de Barcelona, y se celebra cada 25 de diciembre desde hace más de un siglo.",
+          "options": [
+            "200 metros",
+            "1 kilómetro",
+            "50 metros"
+          ],
+          "question": "¿Qué distancia se nada en la Copa Nadal de Barcelona?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "carril-bici-circunvalacion",
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/comunicacion/noticias/las-obras-del-carril-bici-y-los-accesos-peatonales-de-la-circunvalacion-encaran-su-recta-final"
+          },
+          "text": "El Ayuntamiento anunció el 22 de diciembre que las obras del carril bici y de los accesos peatonales de la avenida de la Circunvalación están en su recta final. El recorrido mide 1.769 metros, va desde la rotonda de los Canteros hasta el centro comercial El Portachuelo e incluye aceras renovadas, una pasarela sobre la calle del Romero y rampas para que sea más accesible. Cuando terminen las obras, se reparará el asfaltado de la avenida cuando no llueva ni hiele.",
+          "title": "El nuevo carril bici de la Circunvalación está casi listo",
+          "why": "El objetivo es que sea más fácil y seguro moverse a pie o en bicicleta entre barrios y llegar a tiendas, instalaciones deportivas y zonas verdes.",
+          "word": {
+            "definition": "Que se puede usar en los dos sentidos; en este carril, las bicis podrán ir y volver por el mismo carril.",
+            "term": "bidireccional"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG",
+            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
+            "credit": "Asqueladd, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "linea-6-metro-automatica",
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Madrid Press",
+            "url": "https://madridpress.com/art/352754/la-linea-6-de-metro-cierra-hasta-el-4-de-enero-entre-ciudad-universitaria-y-plaza-eliptica"
+          },
+          "text": "Desde el sábado 26 de diciembre hasta el 4 de enero, los trenes de la línea 6 de Metro de Madrid no circulan entre Ciudad Universitaria y Plaza Elíptica. El corte sirve para seguir probando los trenes de conducción automática, terminar las puertas de andén y hacer mejoras en la estación de Carpetana. Mientras tanto hay autobuses especiales gratuitos, con una frecuencia de paso de entre 3 y 6 minutos. La línea automatizada está prevista para entrar en servicio en el primer trimestre de 2027.",
+          "title": "La línea 6 de Metro para unos días para probar trenes sin conductor",
+          "why": "Si tu familia va a Madrid en Navidad, hay que contar con el autobús en ese tramo; además, será la primera línea automatizada del Metro madrileño.",
+          "word": {
+            "definition": "Puertas de cristal en el borde del andén que solo se abren cuando el tren está parado y alineado con ellas.",
+            "term": "puertas de andén"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Metro_Callao_en_madrid.jpg/960px-Metro_Callao_en_madrid.jpg",
+            "alt": "Un tren del Metro de Madrid en una estación",
+            "credit": "Pixelillo, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Metro_Callao_en_madrid.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "rey-ronda-consultas",
+          "section": "España",
+          "source": {
+            "name": "En Onda (con EFE y COPE)",
+            "url": "https://enonda.es/2026/12/27/rey-ronda-consultas-investidura-feijoo-zarzuela-27-diciembre-2026/"
+          },
+          "text": "El lunes 28 y el martes 29 de diciembre, Felipe VI celebrará en el Palacio de la Zarzuela la ronda de consultas con representantes de los grupos políticos. Es el paso que marca la Constitución para proponer un candidato a la Presidencia del Gobierno tras las elecciones generales del 29 de noviembre. El lunes pasarán seis formaciones y el martes cerrarán Vox, el PSOE y el PP. Cinco formaciones han decidido no acudir a la cita.",
+          "title": "El Rey escucha a los partidos antes de proponer presidente del Gobierno",
+          "why": "Es el paso necesario antes de que el Congreso vote la investidura y España tenga un nuevo presidente del Gobierno.",
+          "word": {
+            "definition": "Votación en el Congreso en la que los diputados deciden si el candidato propuesto puede ser presidente del Gobierno.",
+            "term": "investidura"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg",
+            "alt": "El rey Felipe VI en un acto oficial",
+            "credit": "Saeima, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "id": "frente-frio-domingo",
+          "section": "España",
+          "source": {
+            "name": "Ecoticias, con datos de la AEMET",
+            "url": "https://www.ecoticias.com/medio-ambiente/el-tiempo-hoy-domingo-27-diciembre-2026-aemet"
+          },
+          "text": "Hoy domingo, un frente frío hará bajar las temperaturas máximas en la Península y Baleares, sobre todo en el interior de la mitad norte, según la AEMET. Habrá lluvias en el Cantábrico, el alto Ebro y el norte de Galicia, y por la tarde podrían llegar chubascos al nordeste de Cataluña y a Baleares. La cota de nieve se situará entre los 1.100 y los 1.400 metros y habrá heladas débiles en ambas mesetas.",
+          "title": "Llega un frente frío, con nieve en las montañas del norte",
+          "why": "Es día de vuelta a casa para muchas familias tras Navidad, así que conviene abrigarse y revisar el tiempo y las carreteras si se viaja, especialmente por zonas de montaña.",
+          "word": {
+            "definition": "Altura a partir de la cual las precipitaciones caen en forma de nieve en vez de lluvia.",
+            "term": "cota de nieve"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg",
+            "alt": "Montañas de los Pirineos cubiertas de nieve",
+            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "ucrania-fin-tregua",
+          "section": "Mundo",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/es/mundo/AGYDLUMESFOMNHV4YFJM25MOPI-2026-12-26/"
+          },
+          "text": "Poco después de terminar una tregua navideña de 48 horas, Rusia atacó Kiev con misiles y drones durante la noche del viernes al sábado. Las autoridades ucranianas informaron de una persona muerta, 13 heridas y cortes de electricidad en algunas zonas de la capital. Ambos países se acusaron mutuamente de haber incumplido la tregua. Están previstas nuevas pausas del 31 de diciembre al 2 de enero y del 6 al 8 de enero.",
+          "title": "La pausa de Navidad termina y Kiev vuelve a quedarse sin luz en algunas zonas",
+          "why": "La tregua había dado un breve respiro a la población, pero su final muestra que la guerra continúa y que los ataques contra la electricidad, la calefacción y el agua afectan directamente a la vida diaria de las familias.",
+          "word": {
+            "definition": "Acuerdo para dejar de combatir durante un tiempo determinado, aunque la guerra todavía no haya terminado.",
+            "term": "alto el fuego"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg/960px-%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+            "alt": "Vista de Kiev, la capital de Ucrania, junto al río Dniéper",
+            "credit": "Falin, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "serbia-elecciones",
+          "section": "Mundo",
+          "source": {
+            "name": "Reuters",
+            "url": "https://www.reuters.com/world/serbia-choose-president-vote-overshadowed-by-deadly-munitions-plant-explosion-2026-12-26/"
+          },
+          "text": "Este domingo, Serbia elige a su próximo presidente entre tres candidatos: Radomir Saicic, Ivica Dacic y Bogoljub Karic. Saicic, profesor de Química de 65 años, cuenta con el apoyo del movimiento estudiantil que ganó ampliamente las elecciones parlamentarias del 25 de octubre y parte como favorito. El antiguo presidente Aleksandar Vucic dimitió en septiembre y su partido ha decidido boicotear esta votación. En Serbia el presidente tiene un papel principalmente ceremonial: la mayor parte del poder la tiene el Gobierno.",
+          "title": "Serbia vota para elegir presidente tras un año de grandes cambios",
+          "why": "La votación permite comprobar si el movimiento impulsado por estudiantes mantiene el apoyo ciudadano después de ganar las elecciones parlamentarias.",
+          "word": {
+            "definition": "Negarse a participar en algo, como unas elecciones, para mostrar desacuerdo.",
+            "term": "boicotear"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
+            "alt": "El Parlamento de Serbia en Belgrado",
+            "credit": "George M. Groutas, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
+            "license": "CC BY 2.0"
+          }
+        },
+        {
+          "id": "caminata-espacial-iss",
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "NASA",
+            "url": "https://www.nasa.gov/blogs/spacestation/2026/12/26/nasa-go-for-us-spacewalk-103-to-replace-pump-module/"
+          },
+          "text": "La NASA dio luz verde a una caminata espacial prevista para hoy domingo a las 13:30, hora de España peninsular. Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, intentarán retirar una bomba averiada de uno de los dos circuitos externos que ayudan a mantener una temperatura adecuada en la Estación Espacial Internacional. Ese circuito dejó de funcionar el 21 de diciembre, pero la tripulación está a salvo y el otro circuito funciona con normalidad. Si les queda tiempo, instalarán la bomba de repuesto.",
+          "title": "Dos astronautas salen hoy al espacio para reparar la «nevera» de la estación",
+          "why": "Tener dos circuitos de refrigeración ofrece un sistema de reserva: si uno falla, el otro puede seguir protegiendo los equipos y a la tripulación.",
+          "word": {
+            "definition": "Tener un sistema de reserva preparado para funcionar si el principal se avería.",
+            "term": "redundancia"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
+            "alt": "La Estación Espacial Internacional vista desde una nave",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+            "license": "Dominio público"
+          }
+        },
+        {
+          "id": "lewisuchus-argentina",
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "Argentina.gob.ar / CONICET",
+            "url": "https://www.argentina.gob.ar/noticias/confirman-un-hallazgo-clave-sobre-el-origen-de-los-dinosaurios-en-el-parque-nacional"
+          },
+          "text": "Científicos del CONICET encontraron en el Parque Nacional Talampaya, en Argentina, fósiles muy bien conservados de Lewisuchus admixtus, un animal que vivió hace unos 236 millones de años. Gracias a esos restos pudieron reconstruir casi todo su esqueleto, incluido el primer cráneo completo y la primera mano conocida de un precursor de los dinosaurios. Medía apenas un metro, era un pequeño depredador rápido y vivió entre 3 y 6 millones de años antes de que aparecieran los primeros dinosaurios. Es el pariente más cercano de los dinosaurios conocido hasta ahora.",
+          "title": "Un primo de los dinosaurios aparece casi entero en Argentina",
+          "why": "Es como encontrar una pieza que faltaba en un puzle gigante: ayuda a entender cómo eran los animales justo antes de que surgieran los dinosaurios.",
+          "word": {
+            "definition": "Algo o alguien que aparece antes que otra cosa y anuncia o prepara su llegada.",
+            "term": "precursor"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/TALMLR.jpg/960px-TALMLR.jpg",
+            "alt": "Paisaje de rocas rojizas del Parque Nacional Talampaya, en Argentina",
+            "credit": "Gino Lucas T., Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:TALMLR.jpg",
+            "license": "CC BY 3.0"
+          }
+        },
+        {
+          "id": "copa-nadal",
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "AS",
+            "url": "https://as.com/masdeporte/polideportivo/guillem-pujol-suda-para-revalidar-titulo-y-laura-rodriguez-arrasa-en-la-copa-nadal-f202612-n/"
+          },
+          "text": "El 25 de diciembre se celebró en el puerto de Barcelona la 117.ª edición de la Copa Nadal, la travesía de natación en aguas abiertas más antigua de España, sobre un recorrido de 200 metros. Guillem Pujol ganó en 2 minutos y 17 segundos y sumó su decimotercera victoria consecutiva. Laura Rodríguez venció en la categoría femenina con 2 minutos y 22 segundos y consiguió su séptimo triunfo. Participaron 414 nadadores, de los cuales 162 fueron mujeres.",
+          "title": "Navidad en el agua: dos campeones repiten en la Copa Nadal",
+          "why": "No es solo una carrera: es una tradición navideña con más de un siglo de historia en la que compiten deportistas de élite junto a cientos de aficionados.",
+          "word": {
+            "definition": "Nadar en el mar, un lago o un río, en lugar de hacerlo en una piscina, sin calles ni paredes para impulsarse.",
+            "term": "aguas abiertas"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Weiswampach_triathlon_2007_men_swimming_start.jpg/960px-Weiswampach_triathlon_2007_men_swimming_start.jpg",
+            "alt": "Nadadores en la salida de una travesía en aguas abiertas",
+            "credit": "Steven Fruitsmaak, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Weiswampach_triathlon_2007_men_swimming_start.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "lluvia-meteoros-nueva",
+          "section": "Curiosidad",
+          "source": {
+            "name": "Central Bureau for Astronomical Telegrams (IAU)",
+            "url": "https://www.cbat.eps.harvard.edu/iau/cbet/005700/CBET005796.txt"
+          },
+          "text": "Entre el 17 y el 19 de diciembre, 56 estaciones de cámaras repartidas por siete países registraron 17 meteoros de una lluvia nueva, llamada provisionalmente M2026-Y6. Parecen venir de la constelación de Pegaso y están relacionados con restos del cometa 289P/Blanpain, probablemente expulsados hacia 1830. En los datos de 2019 a 2025 no se había encontrado ningún meteoro de esta lluvia. Los astrónomos señalaron que podría haber más actividad alrededor del 28 de diciembre, aunque no pueden predecir cuántos meteoros se verán.",
+          "title": "Descubren una lluvia de estrellas fugaces que no se había visto antes",
+          "why": "El polvo que produce estas estrellas fugaces lleva casi dos siglos viajando por el espacio. Es una buena ocasión para mirar el cielo, aunque puede verse algún meteoro o puede no verse ninguno.",
+          "word": {
+            "definition": "Destello de luz que se produce cuando un pequeño fragmento de roca o polvo espacial entra en la atmósfera y se calienta. Lo llamamos «estrella fugaz», aunque no es una estrella.",
+            "term": "meteoro"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AGOModra_Leonids98.jpg",
+            "alt": "Estrellas fugaces cruzando el cielo nocturno",
+            "credit": "Juraj Tóth, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:AGOModra_Leonids98.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "think": "La línea 6 de Metro tendrá trenes sin conductor. ¿Te daría confianza viajar en un tren que se conduce solo? ¿Qué ventajas y qué problemas se te ocurren?"
+    }
+  ]
+}

@@ -1,4 +1,4 @@
-const CACHE = "mi-periodico-v1";
+const CACHE = "mi-periodico-v2";
 const SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon.svg"];
 
 self.addEventListener("install", (event) => {
@@ -25,6 +25,20 @@ self.addEventListener("fetch", (event) => {
           return res;
         })
         .catch(() => caches.match("data/editions.json"))
+    );
+    return;
+  }
+  // Imágenes de las noticias: se guardan al verlas para releer sin conexión.
+  if (event.request.destination === "image") {
+    event.respondWith(
+      caches.match(event.request).then((cached) =>
+        cached ||
+        fetch(event.request).then((res) => {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(event.request, copy));
+          return res;
+        })
+      )
     );
     return;
   }

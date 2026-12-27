@@ -3,70 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#1d4ed8">
+<meta name="theme-color" content="#4338ca">
 <title>Mi periódico</title>
 <meta name="description" content="Diez noticias cada día explicadas para ti.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <style>
 :root{
-  --bg:#f8fafc; --card:#fff; --text:#0f172a; --muted:#64748b; --line:#e2e8f0;
-  --accent:#1d4ed8; --accent-soft:#dbeafe; --amber:#f59e0b; --green:#16a34a; --red:#dc2626;
-  --fs:17px; --radius:16px;
+  --bg:#fff7e8; --card:#fffdf8; --text:#23203a; --muted:#6f6a85; --line:#efe3cf;
+  --accent:#4338ca; --accent-soft:#e6e4ff; --amber:#f59e0b; --green:#15803d; --red:#dc2626;
+  --shadow:0 6px 24px rgba(90,60,10,.10),0 1px 4px rgba(90,60,10,.08);
+  --fs:17px; --radius:22px;
+  --serif:Georgia,"Iowan Old Style","Palatino Linotype","Book Antiqua",serif;
 }
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:var(--fs);line-height:1.55}
-header{background:var(--accent);color:#fff;padding:20px 16px 14px;position:sticky;top:0;z-index:10}
-header h1{margin:0;font-size:1.7rem;letter-spacing:-.02em}
-header .date{opacity:.9;font-size:.95rem;margin-top:2px}
-.progress{height:8px;background:rgba(255,255,255,.3);border-radius:99px;margin-top:12px;overflow:hidden}
-.progress>div{height:100%;background:#fff;width:0;transition:width .4s}
-.progress-label{font-size:.85rem;opacity:.95;margin-top:6px}
-main{max-width:720px;margin:0 auto;padding:14px 14px 48px}
-.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}
-.chip{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;font-size:.92rem;cursor:pointer;color:var(--text)}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;
+  font-size:var(--fs);line-height:1.6;-webkit-font-smoothing:antialiased}
+header{color:#fff;padding:26px 18px 18px;position:sticky;top:0;z-index:10;
+  background:
+    radial-gradient(circle at 88% -10%,rgba(245,158,11,.55) 0 90px,transparent 91px),
+    radial-gradient(circle at -6% 115%,rgba(20,184,166,.45) 0 110px,transparent 111px),
+    linear-gradient(120deg,#312e81,#4338ca 55%,#0f766e);
+  box-shadow:0 4px 18px rgba(49,46,129,.35)}
+header .wrap{max-width:760px;margin:0 auto}
+header .kicker{font-size:.8rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.85}
+header h1{margin:2px 0 0;font-family:var(--serif);font-size:2.15rem;line-height:1.1;letter-spacing:-.01em}
+header .date{opacity:.92;font-size:.98rem;margin-top:4px;text-transform:capitalize}
+.progress{height:9px;background:rgba(255,255,255,.28);border-radius:99px;margin-top:14px;overflow:hidden}
+.progress>div{height:100%;border-radius:99px;width:0;transition:width .5s ease;
+  background:linear-gradient(90deg,#fbbf24,#f59e0b)}
+.progress-label{font-size:.86rem;opacity:.95;margin-top:6px}
+main{max-width:760px;margin:0 auto;padding:16px 14px 48px}
+.toolbar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 12px}
+.chip{border:1.5px solid var(--line);background:var(--card);border-radius:99px;padding:6px 14px;
+  font-size:.92rem;cursor:pointer;color:var(--text);display:inline-flex;gap:7px;align-items:center;
+  box-shadow:0 1px 3px rgba(90,60,10,.06)}
+.chip .dot{width:9px;height:9px;border-radius:50%;background:var(--dot,#94a3b8);flex:none}
 .chip.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-select{font-size:.95rem;padding:7px 10px;border-radius:10px;border:1.5px solid var(--line);background:var(--card);color:var(--text)}
-.fontbtn{border:1.5px solid var(--line);background:var(--card);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:.95rem;color:var(--text)}
-.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px;margin-bottom:14px}
-.card.read{opacity:.75}
-.section{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--accent)}
-.card h2{margin:6px 0 8px;font-size:1.3rem;line-height:1.3}
+.chip.active .dot{background:#fff}
+select{font-size:.95rem;padding:7px 10px;border-radius:12px;border:1.5px solid var(--line);
+  background:var(--card);color:var(--text);max-width:100%}
+.fontbtn{border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:6px 12px;
+  cursor:pointer;font-size:.95rem;color:var(--text)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px;margin-bottom:18px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;inset:0 auto 0 0;width:6px;background:var(--sec,var(--accent))}
+.card.read{opacity:.78}
+.card.read::after{content:"✓";position:absolute;top:14px;right:16px;width:28px;height:28px;border-radius:50%;
+  background:var(--green);color:#fff;display:grid;place-items:center;font-weight:700;font-size:.95rem}
+.badge{display:inline-flex;gap:6px;align-items:center;font-size:.78rem;font-weight:800;
+  text-transform:uppercase;letter-spacing:.07em;color:var(--sec,var(--accent));
+  background:color-mix(in srgb,var(--sec,var(--accent)) 12%,transparent);
+  padding:4px 11px;border-radius:99px}
+.meta{font-size:.84rem;color:var(--muted);margin-left:8px}
+.card h2{margin:10px 0 8px;font-family:var(--serif);font-size:1.42rem;line-height:1.28;font-weight:700}
+.card.featured{padding:0 0 20px}
+.card.featured .body{padding:16px 20px 0}
+.card.featured h2{font-size:1.85rem}
+figure.photo{margin:0 0 14px}
+.card.featured figure.photo{margin:0}
+figure.photo .frame{aspect-ratio:16/9;background:linear-gradient(120deg,var(--accent-soft),#fde68a);
+  overflow:hidden;border-radius:14px}
+.card.featured figure.photo .frame{border-radius:0;aspect-ratio:16/8}
+figure.photo img{width:100%;height:100%;object-fit:cover;display:block}
+figure.photo figcaption{font-size:.78rem;color:var(--muted);margin-top:6px;line-height:1.4}
+.card.featured figure.photo figcaption{padding:6px 20px 0}
+figure.photo figcaption a{color:var(--muted)}
 .card p{margin:0 0 10px}
-.why{background:var(--accent-soft);border-radius:12px;padding:10px 14px;margin:10px 0}
-.why b{display:block;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;color:var(--accent)}
-.word{background:#fef3c7;border-radius:12px;padding:10px 14px;margin:10px 0}
+.why{background:color-mix(in srgb,var(--sec,var(--accent)) 9%,transparent);
+  border-left:4px solid var(--sec,var(--accent));border-radius:0 14px 14px 0;padding:10px 14px;margin:12px 0}
+.why b{display:block;font-size:.82rem;text-transform:uppercase;letter-spacing:.06em;color:var(--sec,var(--accent))}
+.word{background:#fef3c7;border-radius:14px;padding:10px 14px;margin:12px 0}
 .word b{color:#92400e}
-.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;align-items:center}
-.btn{border:none;border-radius:99px;padding:8px 16px;font-size:.92rem;cursor:pointer;background:var(--accent);color:#fff}
-.btn.ghost{background:var(--card);color:var(--accent);border:1.5px solid var(--accent)}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;align-items:center}
+.btn{border:none;border-radius:99px;padding:9px 17px;font-size:.93rem;font-weight:600;cursor:pointer;
+  background:var(--sec,var(--accent));color:#fff}
+.btn.ghost{background:transparent;color:var(--sec,var(--accent));border:1.5px solid var(--sec,var(--accent))}
 .btn.fav{background:#fff7ed;color:#c2410c;border:1.5px solid #fdba74}
 .btn.fav.on{background:var(--amber);color:#fff;border-color:var(--amber)}
-.source{font-size:.85rem;color:var(--muted)}
-.source a{color:var(--accent)}
+.source{font-size:.85rem;color:var(--muted);margin-top:10px}
+.source a{color:var(--accent);font-weight:600}
 .quiz h2,.think h2{margin-top:0}
-.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);border-radius:12px;padding:10px 14px;margin:8px 0;cursor:pointer;font-size:1rem;color:var(--text)}
+.opt{display:block;width:100%;text-align:left;border:1.5px solid var(--line);background:var(--card);
+  border-radius:14px;padding:11px 15px;margin:8px 0;cursor:pointer;font-size:1rem;color:var(--text)}
 .opt.correct{border-color:var(--green);background:#dcfce7}
 .opt.wrong{border-color:var(--red);background:#fee2e2}
 .explain{font-size:.95rem;color:var(--muted);margin:4px 0 14px}
-.think{background:linear-gradient(135deg,#eff6ff,#fef3c7)}
-.install{background:var(--card);border:1.5px dashed var(--accent);border-radius:var(--radius);padding:16px;margin-bottom:14px}
+.think{background:linear-gradient(135deg,#e6e4ff,#fef3c7);border:none}
+.think::before{display:none}
+.install{background:var(--card);border:1.5px dashed var(--accent);border-radius:var(--radius);
+  padding:16px 18px;margin-bottom:16px;box-shadow:var(--shadow)}
 .empty{text-align:center;color:var(--muted);padding:40px 16px}
-footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 16px 32px}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:0 16px 34px}
 @media (prefers-color-scheme:dark){
-  :root{--bg:#0b1220;--card:#111c30;--text:#e2e8f0;--muted:#94a3b8;--line:#24344d;--accent-soft:#172e57}
+  :root{--bg:#171423;--card:#221e33;--text:#f0ecfa;--muted:#a79fc0;--line:#372f52;
+    --accent:#a5b4fc;--accent-soft:#2c2750;
+    --shadow:0 6px 24px rgba(0,0,0,.45),0 1px 4px rgba(0,0,0,.4)}
+  .btn{color:#171423}
+  .btn.fav{background:#3a2a12;color:#fdba74}
+  .btn.fav.on{background:var(--amber);color:#171423}
   .word{background:#3a2c07}.word b{color:#fbbf24}
   .opt.correct{background:#052e16}.opt.wrong{background:#450a0a}
-  .think{background:linear-gradient(135deg,#172e57,#3a2c07)}
+  .think{background:linear-gradient(135deg,#2c2750,#3a2c07)}
+  .chip.active{color:#171423}
+  .chip.active .dot{background:#171423}
 }
+@media (prefers-reduced-motion:reduce){.progress>div{transition:none}}
 </style>
 </head>
 <body>
 <header>
-  <h1>🗞️ Mi periódico</h1>
-  <div class="date" id="dateLabel">Cargando la edición de hoy…</div>
-  <div class="progress"><div id="progressBar"></div></div>
-  <div class="progress-label" id="progressLabel"></div>
+  <div class="wrap">
+    <div class="kicker">Tu periódico de cada mañana</div>
+    <h1>🗞️ Mi periódico</h1>
+    <div class="date" id="dateLabel">Cargando la edición de hoy…</div>
+    <div class="progress"><div id="progressBar"></div></div>
+    <div class="progress-label" id="progressLabel"></div>
+  </div>
 </header>
 <main>
   <div class="install" id="installCard" hidden>
@@ -97,11 +151,27 @@ let favIds = new Set(store.get("favs", []));
 let fontSize = store.get("font", 17);
 document.documentElement.style.setProperty("--fs", fontSize + "px");
 
+const SECTIONS = {
+  "Cerca de ti":          { color: "#0f766e", icon: "🏠" },
+  "España":               { color: "#dc2626", icon: "🇪🇸" },
+  "Mundo":                { color: "#2563eb", icon: "🌍" },
+  "Ciencia y tecnología": { color: "#7c3aed", icon: "🔭" },
+  "Naturaleza y animales":{ color: "#16a34a", icon: "🌿" },
+  "Cultura y deporte":    { color: "#ea580c", icon: "🎭" },
+  "Curiosidad":           { color: "#ca8a04", icon: "✨" }
+};
+const secOf = (name) => SECTIONS[name] || { color: "#4338ca", icon: "📰" };
+
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 function fmtDate(iso) {
   const d = new Date(iso + "T12:00:00");
   return d.toLocaleDateString("es-ES", { weekday: "long", day: "numeric", month: "long", year: "numeric" });
+}
+
+function readingTime(s) {
+  const words = ((s.text || "") + " " + (s.why || "")).split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 150));
 }
 
 function speak(text) {
@@ -124,12 +194,28 @@ function updateProgress() {
     : `Has leído ${done} de ${total} noticias`;
 }
 
+function photoHtml(s, featured) {
+  if (!s.image || !s.image.url) return "";
+  const credit = s.image.credit
+    ? `<figcaption>📷 ${s.image.creditUrl
+        ? `<a href="${esc(s.image.creditUrl)}" target="_blank" rel="noopener">${esc(s.image.credit)}</a>`
+        : esc(s.image.credit)}${s.image.license ? " · " + esc(s.image.license) : ""}</figcaption>`
+    : "";
+  return `<figure class="photo">
+    <div class="frame"><img src="${esc(s.image.url)}" alt="${esc(s.image.alt || "")}"
+      loading="${featured ? "eager" : "lazy"}" decoding="async" referrerpolicy="no-referrer"
+      onerror="this.closest('figure').remove()"></div>
+    ${credit}
+  </figure>`;
+}
+
 function render() {
   if (!current) return;
   $("#dateLabel").textContent = "Edición del " + fmtDate(current.date);
   const sections = ["Todas", ...new Set(current.stories.map((s) => s.section))];
   $("#sectionChips").innerHTML = sections.map((s) =>
-    `<button class="chip ${s === sectionFilter ? "active" : ""}" data-section="${esc(s)}">${esc(s)}</button>`).join("");
+    `<button class="chip ${s === sectionFilter ? "active" : ""}" data-section="${esc(s)}">
+       <span class="dot" style="--dot:${secOf(s).color}"></span>${esc(s)}</button>`).join("");
   document.querySelectorAll("[data-section]").forEach((b) =>
     b.addEventListener("click", () => { sectionFilter = b.dataset.section; render(); }));
   $("#favToggle").classList.toggle("active", showFavs);
@@ -137,15 +223,19 @@ function render() {
   let stories = current.stories;
   if (showFavs) stories = stories.filter((s) => favIds.has(current.date + ":" + s.id));
   if (sectionFilter !== "Todas") stories = stories.filter((s) => s.section === sectionFilter);
+  const unfiltered = !showFavs && sectionFilter === "Todas";
 
   let html = "";
   if (!stories.length) html += `<div class="empty">${showFavs ? "Todavía no tienes favoritas en esta edición. Toca ⭐ en una noticia para guardarla." : "No hay noticias en esta sección."}</div>`;
-  for (const s of stories) {
+  stories.forEach((s, i) => {
     const key = current.date + ":" + s.id;
     const isRead = readIds.has(key), isFav = favIds.has(key);
-    html += `<article class="card ${isRead ? "read" : ""}">
-      <div class="section">${esc(s.section)}</div>
+    const featured = unfiltered && i === 0;
+    const sec = secOf(s.section);
+    const inner = `
+      <span class="badge">${sec.icon} ${esc(s.section)}</span><span class="meta">⏱ ${readingTime(s)} min</span>
       <h2>${esc(s.title)}</h2>
+      ${featured ? "" : photoHtml(s, false)}
       <p>${esc(s.text)}</p>
       ${s.why ? `<div class="why"><b>Por qué importa</b>${esc(s.why)}</div>` : ""}
       ${s.word ? `<div class="word">📖 <b>Palabra nueva: ${esc(s.word.term)}.</b> ${esc(s.word.definition)}</div>` : ""}
@@ -154,13 +244,15 @@ function render() {
         <button class="btn" data-read="${esc(s.id)}">${isRead ? "✓ Leída" : "Marcar leída"}</button>
         <button class="btn ghost" data-speak="${esc(s.id)}">🔊 Escuchar</button>
         <button class="btn fav ${isFav ? "on" : ""}" data-fav="${esc(s.id)}">${isFav ? "⭐ Guardada" : "☆ Favorita"}</button>
-      </div>
-    </article>`;
-  }
+      </div>`;
+    html += featured
+      ? `<article class="card featured ${isRead ? "read" : ""}" style="--sec:${sec.color}">${photoHtml(s, true)}<div class="body">${inner}</div></article>`
+      : `<article class="card ${isRead ? "read" : ""}" style="--sec:${sec.color}">${inner}</article>`;
+  });
 
-  if (!showFavs && sectionFilter === "Todas") {
+  if (unfiltered) {
     const answers = store.get("quiz:" + current.date, {});
-    html += `<section class="card quiz"><h2>🧠 Quiz del día</h2>`;
+    html += `<section class="card quiz" style="--sec:#7c3aed"><h2>🧠 Quiz del día</h2>`;
     current.quiz.forEach((q, qi) => {
       html += `<p><strong>${qi + 1}. ${esc(q.question)}</strong></p>`;
       q.options.forEach((opt, oi) => {
