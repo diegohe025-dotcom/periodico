@@ -1,6 +1,264 @@
 {
   "editions": [
     {
+      "date": "2026-12-28",
+      "stories": [
+        {
+          "id": "laboratorio-colores-colmenar",
+          "section": "Cerca de ti",
+          "title": "Hoy en Colmenar: un laboratorio de colores para mezclar arte y ciencia",
+          "text": "Este lunes 28 de diciembre, las actividades de Navidad de Colmenar Viejo incluyen el «Laboratorio de colores», un taller-espectáculo con experimentos que combinan arte y ciencia. Hay un grupo para familias con niños de 3 a 6 años, de 17:15 a 18:15, y otro para niños de 6 a 12 años, de 18:30 a 19:30. El Ayuntamiento avisa de que algunos grupos de las actividades navideñas ya están completos, así que conviene comprobar la inscripción antes de ir.",
+          "why": "Es un plan cercano para las vacaciones y una forma divertida de ver que la ciencia también sirve para crear colores y efectos sorprendentes.",
+          "word": {
+            "term": "experimento",
+            "definition": "Prueba que se hace para observar qué ocurre y aprender de ello; si se repite en las mismas condiciones, debería dar un resultado parecido."
+          },
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/ayuntamiento/concejalias/familia-mayores-juventud-e-infancia/juventud-e-infancia/fines-de-semana/inscripciones-a-las-actividades-de-navidad-2026"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG",
+            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
+            "credit": "Asqueladd, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "plaza-cortes-cervantes",
+          "section": "Cerca de ti",
+          "title": "La plaza de las Cortes de Madrid estrena banco de granito y la firma de Cervantes",
+          "text": "La plaza de las Cortes, junto al Congreso de los Diputados y a la entrada del barrio de las Letras, ha terminado su reforma. Las jardineras provisionales que llevaban allí desde 2010 se han sustituido por un banco corrido de granito que protege el desnivel con la Carrera de San Jerónimo y permite sentarse mirando hacia la plaza. También se han ajardinado los parterres y se ha colocado en el suelo, en latón, la firma de Miguel de Cervantes, justo donde estuvo su estatua entre 1835 y 2009. Un código QR cuenta la historia de la estatua y de la cápsula del tiempo encontrada en las obras de 2009.",
+          "why": "La plaza es más accesible y segura para pasear, y de paso se convierte en una pequeña lección de historia y literatura al aire libre.",
+          "word": {
+            "term": "cápsula del tiempo",
+            "definition": "Caja o recipiente que se entierra con objetos de una época para que personas del futuro los descubran y sepan cómo se vivía entonces."
+          },
+          "source": {
+            "name": "MadridPress, con información del Ayuntamiento de Madrid",
+            "url": "https://madridpress.com/art/352767/el-ayuntamiento-concluye-las-obras-de-mejora-de-la-accesibilidad-y-la-seguridad-de-la-plaza-de-las-cortes"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Plaza_de_las_Cortes.jpg/960px-Plaza_de_las_Cortes.jpg",
+            "alt": "La plaza de las Cortes de Madrid, junto al Congreso de los Diputados",
+            "credit": "Discasto, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Plaza_de_las_Cortes.jpg",
+            "license": "CC BY"
+          }
+        },
+        {
+          "id": "rey-ronda-consultas-lunes",
+          "section": "España",
+          "title": "El Rey empieza hoy la ronda de consultas para proponer presidente del Gobierno",
+          "text": "Felipe VI recibe hoy lunes en el Palacio de la Zarzuela a representantes de seis formaciones políticas, empezando por Cristina Ibarrola, de UPN, y siguiendo con Coalición Canaria, Municipalistas Primero Canarias, el PNV, Compromís y Frente Amplio. Mañana martes será el turno de Vox, el PSOE y el PP. Cinco formaciones han decidido no acudir. Después de escuchar a todos, el Rey propondrá un candidato a la Presidencia del Gobierno, que tendrá que superar la votación de investidura en el Congreso, probablemente a mediados de enero.",
+          "why": "Es el procedimiento que marca la Constitución tras las elecciones del 29 de noviembre: primero se escucha a los partidos y después el Congreso decide.",
+          "word": {
+            "term": "ronda de consultas",
+            "definition": "Reuniones del Rey con los representantes de los partidos para conocer a quién apoya cada uno antes de proponer un candidato a presidente del Gobierno."
+          },
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg",
+            "alt": "El rey Felipe VI en un acto oficial",
+            "credit": "Saeima, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
+            "license": "CC BY-SA 2.0"
+          }
+        },
+        {
+          "id": "dana-posible-28-29",
+          "section": "España",
+          "title": "La AEMET vigila una posible DANA entre hoy y mañana",
+          "text": "La Agencia Estatal de Meteorología contempla que entre este lunes 28 y el martes 29 podría formarse una DANA, una bolsa de aire frío en altura, con lluvias localmente intensas en el litoral mediterráneo, el entorno del mar de Alborán y el oeste de Andalucía. La propia AEMET advierte de que la previsión aún no está cerrada: pequeños cambios en la posición del aire frío pueden cambiar mucho dónde y cuánto llueve. Hacia Nochevieja podrían llegar nuevos frentes por el norte, con nieve en las cordilleras.",
+          "why": "Si tu familia viaja estos días, sobre todo por el Mediterráneo o el sur, conviene mirar la previsión actualizada antes de salir.",
+          "word": {
+            "term": "DANA",
+            "definition": "Depresión aislada en niveles altos: una bolsa de aire frío que se separa de la circulación general y puede dejar lluvias intensas en poco tiempo."
+          },
+          "source": {
+            "name": "Meteorología en Red, con datos de la AEMET",
+            "url": "https://www.meteorologiaenred.com/la-aemet-avisa-una-dana-podria-llegar-entre-el-28-y-el-29-de-diciembre-con-lluvias-fuertes-en-el-mediterraneo.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg",
+            "alt": "Montañas nevadas en invierno",
+            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "serbia-resultado-estudiantil",
+          "section": "Mundo",
+          "title": "Un profesor de Química gana las elecciones presidenciales de Serbia",
+          "text": "Radomir Saicic, profesor de Química de 65 años y candidato de la Lista Estudiantil, ganó el domingo las elecciones presidenciales de Serbia con alrededor del 83 % de los votos, según las primeras proyecciones, todavía pendientes de confirmación oficial. La participación fue baja, de poco más de un tercio del censo. El movimiento impulsado por estudiantes ya había ganado las elecciones parlamentarias de octubre. En Serbia, el presidente tiene un papel sobre todo representativo: la mayor parte del poder la tiene el Gobierno, que aún está por formarse.",
+          "why": "Muestra cómo las protestas de estudiantes contra la corrupción han cambiado la política de un país en poco más de un año.",
+          "word": {
+            "term": "proyección",
+            "definition": "Estimación del resultado de unas elecciones a partir de los votos ya contados o de una muestra; no es todavía el resultado oficial."
+          },
+          "source": {
+            "name": "El País, con datos de Reuters",
+            "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
+            "alt": "El Parlamento de Serbia en Belgrado",
+            "credit": "George M. Groutas, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
+            "license": "CC BY 2.0"
+          }
+        },
+        {
+          "id": "cortina-burbujas-plastico",
+          "section": "Mundo",
+          "title": "Una cortina de burbujas atrapa plástico en los ríos antes de que llegue al mar",
+          "text": "En Ámsterdam y en otros lugares de Países Bajos y Portugal funciona una idea sencilla: un tubo con agujeros en el fondo del canal suelta aire y crea una cortina de burbujas. La corriente empuja el plástico hacia la superficie y hacia un punto de recogida en la orilla, mientras los peces y los barcos pueden pasar. En las pruebas, el sistema capturó alrededor del 86 % del material flotante de ensayo, y en Ámsterdam ya se han recogido más de un millón de trozos de plástico. Eso sí, los expertos recuerdan que lo más importante sigue siendo que el plástico no llegue al río.",
+          "why": "Gran parte del plástico del océano llega por los ríos, así que atraparlo antes, cerca de las ciudades, es más fácil que recogerlo en el mar.",
+          "word": {
+            "term": "microplásticos",
+            "definition": "Trozos de plástico muy pequeños, a veces de menos de un milímetro, que pueden dañar a los animales que los tragan."
+          },
+          "source": {
+            "name": "QuintaEarth",
+            "url": "https://www.quintaearth.com/stories/the-great-bubble-barrier-bubble-barrier"
+          },
+          "image": {
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubble_Barrier_Amsterdam.jpg?width=960",
+            "alt": "La cortina de burbujas en un canal de Ámsterdam",
+            "credit": "The Great Bubble Barrier, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Bubble_Barrier_Amsterdam.jpg",
+            "license": "CC BY-SA 4.0"
+          }
+        },
+        {
+          "id": "caminata-espacial-completada",
+          "section": "Ciencia y tecnología",
+          "title": "Los astronautas instalan la bomba de repuesto en la Estación Espacial",
+          "text": "Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, completaron el domingo una caminata espacial de seis horas y nueve minutos fuera de la Estación Espacial Internacional. Consiguieron soltar la conexión que estaba atascada, retirar la bomba averiada del sistema de refrigeración e instalar la de repuesto, cuyos motores se probaron con éxito desde tierra. Aún falta conectar los cuatro tubos por los que circula el líquido refrigerante: eso se hará en una tercera caminata, prevista no antes del martes 29.",
+          "why": "La estación necesita deshacerse del calor de sus equipos; reparar el circuito devuelve al sistema su reserva de seguridad.",
+          "word": {
+            "term": "refrigerante",
+            "definition": "Líquido o gas que circula por un circuito para transportar el calor de un sitio a otro y así enfriar máquinas o habitaciones."
+          },
+          "source": {
+            "name": "NASA",
+            "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
+            "alt": "La Estación Espacial Internacional vista desde una nave",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+            "license": "Dominio público"
+          }
+        },
+        {
+          "id": "musarana-colorado",
+          "section": "Naturaleza y animales",
+          "title": "Descubren una musaraña de 2 gramos, el primer mamífero terrestre nuevo en EE. UU. en 88 años",
+          "text": "Un equipo de la Universidad de Colorado Boulder ha descrito una especie nueva de musaraña, Sorex miipuvuchi, que vive en las montañas de San Juan, en Colorado. Mide unos 7 centímetros y pesa alrededor de 2 gramos, menos que una moneda pequeña. La pista apareció en 2012, con un cráneo que no encajaba con ninguna especie conocida, y han hecho falta más de diez años de análisis para confirmarla. Solo se conocen nueve ejemplares, todos en una franja de montaña entre 2.300 y 2.600 metros de altura. Su nombre viene de una palabra del pueblo ute que significa «pequeño».",
+          "why": "Demuestra que aún quedan especies por descubrir incluso en lugares muy estudiados, y que protegerlas exige primero conocerlas.",
+          "word": {
+            "term": "especie",
+            "definition": "Grupo de seres vivos muy parecidos entre sí que pueden reproducirse entre ellos; describir una especie nueva es demostrar que es distinta de todas las conocidas."
+          },
+          "source": {
+            "name": "Cienradios, con información de la Universidad de Colorado Boulder",
+            "url": "https://ar.cienradios.com/ciencia/descubren-en-estados-unidos-una-musarana-de-2-gramos-el-primer-mamifero-terrestre-nuevo-en-88-anos/"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MaskedShrew23.jpg",
+            "alt": "Una musaraña enmascarada, pariente cercana de la especie recién descrita",
+            "credit": "U.S. National Park Service, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:MaskedShrew23.jpg",
+            "license": "Dominio público"
+          }
+        },
+        {
+          "id": "gimnasia-ritmica-balance",
+          "section": "Cultura y deporte",
+          "title": "La gimnasia rítmica española cierra un 2026 de oro y ya mira a Los Ángeles 2028",
+          "text": "La seleccionadora Alejandra Quereda hace balance de un año sobresaliente: el conjunto español ganó tres oros en el Europeo y el oro en el concurso completo del Mundial, y ya tiene asegurada la plaza por equipos para los Juegos Olímpicos de Los Ángeles 2028. El próximo gran objetivo es conseguir también la clasificación de las gimnastas individuales, con el Mundial de Bakú de septiembre de 2027 en el horizonte. Quereda destaca la «limpieza de ejecución»: hacer los ejercicios difíciles sin pequeños fallos.",
+          "why": "Es la primera clasificación olímpica española para Los Ángeles 2028 y llega dos años antes, lo que permite preparar los Juegos con calma.",
+          "word": {
+            "term": "conjunto",
+            "definition": "En gimnasia rítmica, equipo de cinco gimnastas que actúa a la vez con aparatos como pelotas, aros o mazas, de forma sincronizada."
+          },
+          "source": {
+            "name": "Artículo 14, con entrevista de EFE",
+            "url": "https://www.articulo14.es/deportes/alejandra-quereda-no-se-conforma-esperamos-seguir-escribiendo-historia-20261228.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg/960px-Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg",
+            "alt": "Exhibición de gimnasia rítmica en Madrid",
+            "credit": "Javier Perez Montes, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg",
+            "license": "CC BY-SA"
+          }
+        },
+        {
+          "id": "danza-locos-fuente-carreteros",
+          "section": "Curiosidad",
+          "title": "Hoy, en un pueblo de Córdoba, bailan los «locos» y un oso para despedir los malos augurios",
+          "text": "Cada 28 de diciembre, Fuente Carreteros, en Córdoba, celebra la Danza de los Locos y el Baile del Oso, tradiciones traídas por colonos centroeuropeos en el siglo XVIII y declaradas Bien de Interés Cultural en 2023. Seis bailarines con trajes de cintas de colores y castañuelas danzan alrededor de la «loquilla», y después un vecino disfrazado de oso recorre la plaza con su domador para espantar las desgracias y las malas cosechas antes del año nuevo. La fiesta empieza a mediodía en la Plaza Real, con pestiños para los visitantes.",
+          "why": "Es un ejemplo de cómo un pueblo pequeño conserva durante siglos una tradición que cuenta su propia historia.",
+          "word": {
+            "term": "augurio",
+            "definition": "Señal que, según las creencias populares, anuncia algo bueno o malo que va a pasar."
+          },
+          "source": {
+            "name": "Andalucía Informa",
+            "url": "https://andaluciainforma.es/actualidad/el-pueblo-de-cordoba-que-celebra-cada-28-de-diciembre-el-baile-del-oso-y-una-tradicion-centenaria/"
+          },
+          "image": {
+            "url": "https://www.juntadeandalucia.es/presidencia/portavoz/resources/files/2023/6/5/1685964482102TCD%20danza_locos_fuente_carreteros.jpg",
+            "alt": "Bailarines de la Danza de los Locos de Fuente Carreteros con trajes de cintas de colores",
+            "credit": "Junta de Andalucía",
+            "creditUrl": "https://www.juntadeandalucia.es/presidencia/portavoz/cultura/183266/JuntadeAndalucia/ConsejodeGobierno",
+            "license": "Imagen institucional"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "¿Qué se ha colocado en el suelo de la plaza de las Cortes de Madrid?",
+          "options": [
+            "La firma de Miguel de Cervantes en latón",
+            "Una estrella de cine",
+            "Un mapa del Metro"
+          ],
+          "answer": 0,
+          "explanation": "Marca el lugar donde estuvo la estatua de Cervantes entre 1835 y 2009, junto a un código QR con su historia."
+        },
+        {
+          "question": "¿Cuánto pesa la nueva musaraña descubierta en Colorado?",
+          "options": [
+            "Unos 2 kilos",
+            "Unos 2 gramos",
+            "Unos 200 gramos"
+          ],
+          "answer": 1,
+          "explanation": "Pesa alrededor de 2 gramos, menos que una moneda pequeña, y mide unos 7 centímetros."
+        },
+        {
+          "question": "¿Qué falta para terminar de reparar la refrigeración de la Estación Espacial?",
+          "options": [
+            "Cambiar las placas solares",
+            "Conectar los cuatro tubos del líquido refrigerante",
+            "Pintar la estación"
+          ],
+          "answer": 1,
+          "explanation": "La bomba de repuesto ya está instalada y probada; los tubos se conectarán en una tercera caminata espacial."
+        }
+      ],
+      "think": "Hoy es el Día de los Santos Inocentes, cuando mucha gente gasta bromas. ¿Dónde está el límite entre una broma divertida y una que puede hacer daño o engañar a mucha gente?"
+    },
+    {
       "date": "2026-12-27",
       "quiz": [
         {
