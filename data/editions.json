@@ -1,6 +1,264 @@
 {
   "editions": [
     {
+      "date": "2026-12-30",
+      "quiz": [
+        {
+          "answer": 0,
+          "explanation": "Sídney va diez horas por delante de la España peninsular, así que su medianoche llega a las 14:00 de aquí.",
+          "options": [
+            "A las 14:00",
+            "A las 21:00",
+            "A la misma hora que en Madrid"
+          ],
+          "question": "¿A qué hora de España será medianoche en Sídney el 31 de diciembre?"
+        },
+        {
+          "answer": 1,
+          "explanation": "El Hubble detectó gas cayendo hacia la estrella: su campo magnético lo atrapa como un sifón, algo nunca visto.",
+          "options": [
+            "Empuja su atmósfera hacia el espacio",
+            "Atrae su atmósfera con su campo magnético",
+            "Lo está enfriando poco a poco"
+          ],
+          "question": "¿Qué está haciendo la estrella DS Tucanae A con su planeta?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Los cuartos son solo un aviso; las uvas se comen una a una con las doce campanadas.",
+          "options": [
+            "Cuando baja la bola",
+            "Con los cuartos",
+            "Con la primera de las doce campanadas"
+          ],
+          "question": "En Nochevieja, ¿cuándo hay que empezar a comer las uvas?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "preuvas-colmenar-2026",
+          "image": {
+            "alt": "Miles de personas en unas preúvas en la Puerta del Sol de Madrid, en una foto de archivo",
+            "credit": "Diario de Madrid, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Miles_de_personas_participan_en_las_%E2%80%9Cpre%C3%BAvas%E2%80%9D_de_la_Puerta_del_Sol_01.jpg",
+            "license": "CC BY 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Miles_de_personas_participan_en_las_%E2%80%9Cpre%C3%BAvas%E2%80%9D_de_la_Puerta_del_Sol_01.jpg?width=960"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Cadena SER Madrid Norte",
+            "url": "https://cadenaser.com/cmadrid/2026/12/29/el-norte-de-madrid-adelanta-las-campanadas-con-sus-fiestas-de-preuvas-ser-madrid-norte/"
+          },
+          "text": "Esta tarde, de 18:00 a 21:00, la carpa de Villa Navidad de Colmenar Viejo acoge una fiesta de preúvas para familias, con animación musical y DJ. Es un ensayo de las campanadas de Nochevieja un día antes, pensado para que los niños puedan celebrar sin esperar a medianoche. Otros municipios del norte de Madrid, como Alcobendas o San Sebastián de los Reyes, también preparan sus propias fiestas entre hoy y mañana.",
+          "title": "Colmenar ensaya hoy las campanadas con sus preúvas familiares",
+          "why": "Las preúvas permiten vivir la tradición de las doce uvas en un horario más cómodo para las familias.",
+          "word": {
+            "definition": "Ensayo de las campanadas de Nochevieja que se celebra el 30 de diciembre, un día antes, tomando las uvas por adelantado.",
+            "term": "preúvas"
+          }
+        },
+        {
+          "id": "reyes-solidarios-colmenar",
+          "image": {
+            "alt": "Cabalgata de Reyes Magos en Madrid, en una foto de archivo",
+            "credit": "Diario de Madrid, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+            "license": "CC BY",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/960px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/comunicacion/noticias/la-solidaridad-del-rotary-club-sierra-de-madrid-llevara-la-ilusion-de-los-reyes-magos-a-60-ninos-de-colmenar-viejo"
+          },
+          "text": "El Rotary Club Sierra de Madrid, junto con la ONG Pajes Mágicos y el Ayuntamiento, ha reunido regalos para 60 niños de Colmenar Viejo de entre 7 meses y 13 años. Los regalos se entregarán a las familias a través de la Concejalía de Política Social, para que los niños los encuentren en casa la mañana del 6 de enero. El objetivo es que ningún niño del municipio se quede sin regalos estas Navidades.",
+          "title": "Los Reyes Magos llegarán a 60 niños de Colmenar gracias a una campaña solidaria",
+          "why": "Muestra cómo vecinos y voluntarios se organizan para que la ilusión de Reyes llegue también a las familias con menos recursos.",
+          "word": {
+            "definition": "Que ayuda a otras personas, sobre todo a quienes lo necesitan, sin esperar nada a cambio.",
+            "term": "solidario"
+          }
+        },
+        {
+          "id": "investidura-feijoo-enero",
+          "image": {
+            "alt": "El Congreso de los Diputados de Madrid engalanado, en una foto de archivo",
+            "credit": "VOX Congreso, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:El_Congreso_de_los_Diputados_engalonado_para_la_jura_princesa_Leonor.jpg",
+            "license": "CC0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/El_Congreso_de_los_Diputados_engalonado_para_la_jura_princesa_Leonor.jpg?width=960"
+          },
+          "section": "España",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/espana/2026-12-29/el-rey-encarga-la-investidura-a-alberto-nunez-feijoo.html"
+          },
+          "text": "El rey Felipe VI ha propuesto a Alberto Núñez Feijóo, líder del PP, como candidato a presidente del Gobierno, tras reunirse con los partidos. Feijóo cuenta con 186 votos a favor, diez más que la mayoría absoluta, gracias al apoyo de Vox y UPN, aunque PP y Vox aún negocian si gobernarán juntos. La presidenta del Congreso, Cayetana Álvarez de Toledo, ha fijado el debate de investidura para los días 12 y 13 de enero. El PSOE ha anunciado que votará en contra.",
+          "title": "El debate para elegir presidente del Gobierno será el 12 y 13 de enero",
+          "why": "En ese debate se decidirá quién preside el Gobierno de España durante los próximos años.",
+          "word": {
+            "definition": "Votación en el Congreso en la que los diputados deciden si apoyan a un candidato a presidente del Gobierno.",
+            "term": "investidura"
+          }
+        },
+        {
+          "id": "temporal-nochevieja-aemet",
+          "image": {
+            "alt": "Olas rompiendo contra la costa durante un temporal, en una foto de archivo",
+            "credit": "Dietmar Rabich, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Costa_Adeje_(Tenerife,_Spain),_K%C3%BCste_--_2026_--_4895.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Costa_Adeje_(Tenerife,_Spain),_K%C3%BCste_--_2026_--_4895.jpg?width=960"
+          },
+          "section": "España",
+          "source": {
+            "name": "El Folio, con datos de AEMET",
+            "url": "https://elfolio.es/temporal-en-nochevieja/"
+          },
+          "text": "La Agencia Estatal de Meteorología (AEMET) prevé un cambio de tiempo desde hoy miércoles: llegará aire polar marítimo con lluvias, nevadas y viento. La nieve puede bajar hasta los 1.000 o 1.200 metros en las montañas del norte, y en las costas de Galicia y Asturias las olas podrían alcanzar entre seis y ocho metros en Nochevieja y Año Nuevo, con avisos naranjas. En el centro y el sur el tiempo será más estable, pero con heladas en el interior y menos de 5 grados a la hora de las campanadas en muchas zonas.",
+          "title": "Nochevieja con frío, nieve en el norte y olas de hasta ocho metros",
+          "why": "Si viajas estos días, conviene consultar el tiempo y extremar la precaución en la costa y en la carretera.",
+          "word": {
+            "definition": "Altura a partir de la cual las precipitaciones caen en forma de nieve en lugar de lluvia.",
+            "term": "cota de nieve"
+          }
+        },
+        {
+          "id": "onu-cuba-sin-resolucion",
+          "image": {
+            "alt": "Sede de la ONU en Nueva York, en una foto de archivo",
+            "credit": "Dendodge, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:United_Nations_HQ.jpg",
+            "license": "Dominio público",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/United_Nations_HQ.jpg?width=960"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "El Nuevo Día",
+            "url": "https://www.elnuevodia.com/noticias/mundo/notas/estados-unidos-y-cuba-chocan-en-naciones-unidas-por-ataque-estadounidense-contra-la-isla/"
+          },
+          "text": "El Consejo de Seguridad de la ONU se reunió ayer de urgencia tras el bombardeo estadounidense del lunes contra instalaciones del puerto de La Habana. Estados Unidos defendió que actuó contra una amenaza de drones y misiles; Cuba lo niega y califica el ataque de ilegal. El secretario general, António Guterres, condenó el uso de la fuerza y pidió evitar una escalada. La sesión terminó sin votar ninguna resolución ni declaración conjunta, porque los países están muy divididos.",
+          "title": "La ONU debate el ataque de Estados Unidos a Cuba, pero no aprueba ninguna resolución",
+          "why": "Cuando dos países se enfrentan, la ONU es el lugar donde el resto del mundo intenta frenar el conflicto hablando, aunque no siempre lo consigue.",
+          "word": {
+            "definition": "Decisión oficial que aprueba un organismo como la ONU. Las del Consejo de Seguridad pueden ser obligatorias para los países.",
+            "term": "resolución"
+          }
+        },
+        {
+          "id": "sidney-ano-nuevo",
+          "image": {
+            "alt": "La Ópera de Sídney iluminada de noche junto al puerto, en una foto de archivo",
+            "credit": "Diliff, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_-_Dec_2008.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Sydney_Opera_House_-_Dec_2008.jpg?width=960"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "La Revue des Hotels",
+            "url": "https://larevuedeshotels.com/es/nochevieja-en-el-mundo-horas-fuegos-artificiales"
+          },
+          "text": "La ciudad australiana de Sídney prepara uno de los espectáculos de Año Nuevo más famosos del mundo, con fuegos artificiales sobre su puerto, el puente y la Ópera. Habrá dos espectáculos: uno familiar a las 21:00 y el de medianoche. Como Australia va muy por delante en el reloj, su medianoche llegará a las 14:00 del 31 de diciembre en la España peninsular. Este año se lanzarán fuegos desde unos 270 puntos del puerto, una cifra récord según la organización.",
+          "title": "Sídney recibirá 2027 cuando en España aún sea la hora de comer",
+          "why": "El Año Nuevo no llega a la vez a todo el planeta: entra hora a hora, siguiendo los husos horarios de la Tierra.",
+          "word": {
+            "definition": "Cada una de las franjas en que se divide la Tierra y que comparten la misma hora oficial.",
+            "term": "huso horario"
+          }
+        },
+        {
+          "id": "hubble-estrella-planeta",
+          "image": {
+            "alt": "El telescopio espacial Hubble en órbita, en una foto de archivo de la NASA",
+            "credit": "NASA/JSC, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Space_Telescope_Hubble_2009.jpg",
+            "license": "Dominio público",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Space_Telescope_Hubble_2009.jpg?width=960"
+          },
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "Tiempo.com, con información de la NASA",
+            "url": "https://www.tiempo.com/ram/hubble-atmosfera-de-un-planeta-despojada-estrella.html"
+          },
+          "text": "Astrónomos que usan el telescopio espacial Hubble han descubierto algo nunca visto: el planeta DS Tucanae A b, del tamaño de Neptuno y situado a unos 140 años luz, está perdiendo su atmósfera, pero el gas no escapa al espacio, sino que cae hacia su estrella a entre 100 y 400 kilómetros por segundo. La explicación más probable es que el campo magnético de la estrella, joven y muy activa, atrapa el gas y lo canaliza hacia ella, como un sifón. El estudio se publicó el 24 de diciembre en la revista Nature Astronomy.",
+          "title": "El Hubble ve cómo una estrella se bebe la atmósfera de su planeta",
+          "why": "Ayuda a entender cómo eran los planetas jóvenes y por qué algunos acaban perdiendo su atmósfera y quedándose como rocas desnudas.",
+          "word": {
+            "definition": "Capa de gases que rodea a un planeta. En la Tierra nos permite respirar y nos protege.",
+            "term": "atmósfera"
+          }
+        },
+        {
+          "id": "lince-umbrella-donana",
+          "image": {
+            "alt": "Un lince ibérico en el campo, en una foto de archivo",
+            "credit": "Diego Delso, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_06.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Lince_ib%C3%A9rico_(Lynx_pardinus),_Almuradiel,_Ciudad_Real,_Espa%C3%B1a,_2021-12-19,_DD_06.jpg?width=960"
+          },
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "Ecoticias",
+            "url": "https://www.ecoticias.com/naturaleza/cria-lince-iberico-acebuche-donana-inseminacion-artificial"
+          },
+          "text": "El centro de cría de lince ibérico de El Acebuche, en Doñana, prepara la temporada de cría con siete hembras. Seis ya tienen un macho asignado, elegido por su genética, pero Umbrella no, y los cuidadores se plantean probar con ella la inseminación artificial, algo que nunca se ha intentado allí. En 2026 nacieron en el centro 16 cachorros y 13 salieron adelante. El último censo cuenta 2.663 linces ibéricos en la península, una especie que estuvo a punto de desaparecer.",
+          "title": "Una lince de Doñana podría ser madre con ayuda de la ciencia",
+          "why": "Cada cachorro cuenta para que el lince ibérico, que solo vive en España y Portugal, siga recuperándose.",
+          "word": {
+            "definition": "Parte de la biología que estudia cómo se heredan las características de padres a hijos a través del ADN.",
+            "term": "genética"
+          }
+        },
+        {
+          "id": "san-silvestre-vallecana-2026",
+          "image": {
+            "alt": "Corredores de la San Silvestre Vallecana, muchos disfrazados, en una foto de archivo",
+            "credit": "Barcex, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:San_Silvestre_Vallecana_2024_-_241231_182038.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/San_Silvestre_Vallecana_2024_-_241231_182038.jpg/960px-San_Silvestre_Vallecana_2024_-_241231_182038.jpg"
+          },
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "Running Valencia",
+            "url": "https://runningvalencia.com/actualidad/san-silvestre-vallecana-2026-recorrido-cursa-dels-nassos/"
+          },
+          "text": "Mañana, 31 de diciembre, Madrid despedirá el año corriendo con la San Silvestre Vallecana, una carrera de 10 kilómetros desde Concha Espina, junto al Bernabéu, hasta Vallecas. Participarán unas 42.000 personas en la prueba popular, muchas disfrazadas. En la prueba internacional, las mujeres de élite tendrán por primera vez su propia salida, a las 19:55, un minuto y medio antes que el resto. La palentina Marta García buscará su tercera victoria consecutiva.",
+          "title": "La San Silvestre Vallecana estrenará salida propia para las corredoras de élite",
+          "why": "Es una de las carreras más populares de España y una forma festiva de hacer deporte el último día del año.",
+          "word": {
+            "definition": "En deporte, grupo de los mejores deportistas de una disciplina, los que compiten al más alto nivel.",
+            "term": "élite"
+          }
+        },
+        {
+          "id": "uvas-cuartos-campanadas",
+          "image": {
+            "alt": "Bolsitas con doce uvas preparadas para las campanadas de Nochevieja",
+            "credit": "Juan Emilio Prades Bel, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Las_12_uvas_de_Nochevieja._Las_12_uvas_de_la_suerte_(Espa%C3%B1a).jpg",
+            "license": "CC BY 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Las_12_uvas_de_Nochevieja._Las_12_uvas_de_la_suerte_(Espa%C3%B1a).jpg?width=960"
+          },
+          "section": "Curiosidad",
+          "source": {
+            "name": "InFrontera",
+            "url": "https://infrontera.mx/2026/12/28/por-que-comemos-12-uvas-en-ano-nuevo-el-origen-de-una-tradicion-muy-nuestra/"
+          },
+          "text": "Mañana a medianoche, millones de personas en España intentarán comerse doce uvas al ritmo del reloj de la Puerta del Sol. El truco está en no confundirse: primero baja la bola y suenan los cuartos, cuatro grupos de dos toques rápidos, y solo después llegan las doce campanadas, separadas por unos tres segundos. Una uva por campanada, ninguna por los cuartos. La costumbre se popularizó en 1909, cuando los productores de uva de Alicante vendieron su excedente como «uvas de la suerte», aunque ya existía antes.",
+          "title": "¿Sabes distinguir los cuartos de las campanadas? Ahí está el truco de las uvas",
+          "why": "Conocer el orden de los toques evita empezar a comer antes de tiempo y atragantarse con las uvas.",
+          "word": {
+            "definition": "Toques del reloj que marcan los cuartos de hora. En Nochevieja suenan justo antes de las doce campanadas.",
+            "term": "cuartos"
+          }
+        }
+      ],
+      "think": "Si pudieras elegir una tradición de fin de año para tu familia, ¿cuál sería: preúvas con amigos, correr una San Silvestre disfrazada o inventar una nueva? ¿Por qué?"
+    },
+    {
       "date": "2026-12-29",
       "stories": [
         {
