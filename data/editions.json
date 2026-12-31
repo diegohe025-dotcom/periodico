@@ -1,6 +1,264 @@
 {
   "editions": [
     {
+      "date": "2026-12-31",
+      "quiz": [
+        {
+          "answer": 1,
+          "explanation": "Es un alto el fuego de dos días, la segunda de las tres treguas de estas fiestas.",
+          "options": [
+            "Una semana",
+            "48 horas",
+            "Todo el mes de enero"
+          ],
+          "question": "¿Cuánto dura la tregua de Año Nuevo entre Ucrania y Rusia?"
+        },
+        {
+          "answer": 0,
+          "explanation": "Combinaron dos técnicas de imagen para ver el esqueleto dentro de la roca sin destruir el fósil.",
+          "options": [
+            "Con tomografía de neutrones y rayos X",
+            "Golpeando la roca con mucho cuidado",
+            "Esperando a que se deshiciera sola"
+          ],
+          "question": "¿Cómo estudiaron los científicos el reptil del Jurásico sin romper la roca?"
+        },
+        {
+          "answer": 2,
+          "explanation": "Su medianoche llega a las 11:00 del 31 de diciembre, hora peninsular española.",
+          "options": [
+            "Sídney, en Australia",
+            "La Puerta del Sol, en Madrid",
+            "Kiritimati, en Kiribati"
+          ],
+          "question": "¿Qué lugar habitado recibe primero el año 2027?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "san-silvestre-colmenar-2026",
+          "image": {
+            "alt": "Vista de Colmenar Viejo, en una foto de archivo",
+            "credit": "Zarateman, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo_31.jpg",
+            "license": "CC0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Colmenar_Viejo_31.jpg/960px-Colmenar_Viejo_31.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Cadena SER Madrid Norte",
+            "url": "https://cadenaser.com/cmadrid/2026/12/30/el-conflicto-con-la-policia-local-de-colmenar-viejo-obliga-a-sacar-la-san-silvestre-del-casco-urbano-ser-madrid-norte/"
+          },
+          "text": "Hoy se celebra la XI San Silvestre de Colmenar Viejo. La carrera de 10 kilómetros sale a las 10:00 desde el Polideportivo Municipal Martín Colmenarejo, después van la de 6 kilómetros y la marcha andando, y hacia las 12:00 llegan las carreras infantiles en la pista. Este año el recorrido sale por la Calleja de la Dehesa hacia las afueras y la Dehesa de Navalvillar, en lugar de cruzar el centro. El Ayuntamiento lo ha cambiado por seguridad y obras, en medio de un conflicto laboral con la Policía Local: los agentes denuncian que a veces hay una sola patrulla para todo el municipio, y el alcalde critica que no hagan turnos extra.",
+          "title": "Colmenar despide el año corriendo, con un recorrido nuevo fuera del casco urbano",
+          "why": "Es la fiesta deportiva de fin de año del pueblo, y el cambio de recorrido muestra cómo un desacuerdo laboral puede afectar a planes de todos.",
+          "word": {
+            "definition": "La parte construida de un pueblo o ciudad, donde están las calles y las casas.",
+            "term": "casco urbano"
+          }
+        },
+        {
+          "id": "plan-es-adoptar-colmenar",
+          "image": {
+            "alt": "Un perro pastor mirando a la cámara, en una foto de archivo",
+            "credit": "Basotxerri, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Sara_-_Perro_Pastor_01.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Sara_-_Perro_Pastor_01.jpg/960px-Sara_-_Perro_Pastor_01.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Más Interés Madrid",
+            "url": "https://masinteresmadrid.com/madrid-abre-las-puertas-de-17-centros-de-acogida-esta-navidad-para-impulsar-la-adopcion-responsable"
+          },
+          "text": "La Comunidad de Madrid ha presentado en el centro de acogida de Colmenar Viejo la campaña «El plan es adoptar». Diecisiete centros de la región celebran jornadas de puertas abiertas hasta el 5 de enero para que las familias conozcan a perros y gatos que buscan hogar. Entre enero y septiembre de 2026 se adoptaron 4.754 animales en la región, y solo el centro de Colmenar, que atiende a 85 pueblos pequeños, encontró familia a 142. Además, allí se construye una nave nueva con 48 cheniles.",
+          "title": "«El plan es adoptar»: 17 centros de animales abren sus puertas hasta el 5 de enero",
+          "why": "En Navidad mucha gente piensa en regalar una mascota. La campaña recuerda que un animal no es un juguete: adoptarlo es un compromiso de muchos años.",
+          "word": {
+            "definition": "Espacio cerrado y seguro donde duerme y descansa un perro en un centro de acogida.",
+            "term": "chenil"
+          }
+        },
+        {
+          "id": "cambios-enero-2027-espana",
+          "image": {
+            "alt": "La estación de Chamartín de Madrid vista desde arriba, en una foto de archivo",
+            "credit": "Teoamez, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madrid-Chamart%C3%ADn_train_station_from_Torre_Espacio.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Madrid-Chamart%C3%ADn_train_station_from_Torre_Espacio.jpg/960px-Madrid-Chamart%C3%ADn_train_station_from_Torre_Espacio.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "QueNoTeCobren",
+            "url": "https://www.quenotecobren.com/2026/12/enero-de-2027-que-cambia-en-tu-nomina.html"
+          },
+          "text": "El 1 de enero entran en vigor varias normas ya publicadas en el Boletín Oficial del Estado. El salario mínimo sube a 1.286 euros brutos al mes en 14 pagas. Las pensiones contributivas, las que cobran muchos abuelos, suben un 3,5 %. Y los abonos de transporte con descuento siguen todo 2027: el mensual de Cercanías costará 20 euros, 10 euros para los nacidos entre 2001 y 2012 y será gratis para los nacidos desde 2013.",
+          "title": "Lo que cambia mañana en España: sueldo mínimo, pensiones y abono de Cercanías",
+          "why": "Son cambios que se notan en casa: en el sueldo de quien cobra el mínimo, en la pensión de los abuelos y en lo que cuesta ir en tren.",
+          "word": {
+            "definition": "La cantidad más baja que una empresa puede pagar por ley a una persona que trabaja a jornada completa.",
+            "term": "salario mínimo"
+          }
+        },
+        {
+          "id": "campanadas-television-2026",
+          "image": {
+            "alt": "El reloj de la Puerta del Sol de Madrid, en una foto de archivo",
+            "credit": "Tomás Fano, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madrid._Puerta_del_Sol_square._Clock._Spain_(2746517432).jpg",
+            "license": "CC BY-SA 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Madrid._Puerta_del_Sol_square._Clock._Spain_%282746517432%29.jpg/960px-Madrid._Puerta_del_Sol_square._Clock._Spain_%282746517432%29.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "El Folio",
+            "url": "https://elfolio.es/programacion-tv-nochevieja-2026/"
+          },
+          "text": "La televisión española despide 2026 con especiales de humor y música antes de las doce uvas. En La 1, José Mota abre la noche a las 21:50 y las Campanadas llegan a las 23:35 desde la Puerta del Sol. En Antena 3 y laSexta, Cristina Pedroche y Alberto Chicote presentarán las campanadas juntos por undécima vez. Y cuando en la Península ya sea la una de la madrugada, La 1 repetirá la fiesta con las campanadas de Canarias, donde el año nuevo llega una hora más tarde.",
+          "title": "Esta noche, campanadas en casi todas las cadenas… y una hora después, las de Canarias",
+          "why": "Ver las campanadas en la tele es una tradición compartida por millones de familias, y cada cadena compite por ser la elegida.",
+          "word": {
+            "definition": "Los doce toques de campana de medianoche del 31 de diciembre, con los que se comen las doce uvas.",
+            "term": "campanadas"
+          }
+        },
+        {
+          "id": "tregua-ano-nuevo-ucrania-rusia",
+          "image": {
+            "alt": "La catedral de San Volodímir en Kiev, capital de Ucrania, en una foto de archivo",
+            "credit": "Petar Milošević, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:St._Volodymyr%27s_Cathedral_in_Kiev.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/St._Volodymyr%27s_Cathedral_in_Kiev.jpg/960px-St._Volodymyr%27s_Cathedral_in_Kiev.jpg"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "Cadena SER",
+            "url": "https://cadenaser.com/nacional/2026/12/30/rusia-y-ucrania-se-preparan-para-una-nueva-tregua-por-ano-nuevo-entre-ataques-mortales-y-un-intercambio-de-prisioneros-cadena-ser/"
+          },
+          "text": "Anoche entró en vigor un alto el fuego de dos días entre Ucrania y Rusia, negociado con la mediación de Estados Unidos. Es la segunda de tres treguas de estas fiestas: hubo una en Navidad y habrá otra el 6 y 7 de enero, por la Navidad ortodoxa. Además, ambos países están intercambiando prisioneros: 350 soldados de cada lado ya han vuelto a casa y en total serán 1.400, con otro intercambio previsto hacia el 7 de enero. La guerra no ha terminado: horas antes de la tregua todavía hubo ataques con víctimas.",
+          "title": "Ucrania y Rusia empiezan una tregua de 48 horas por Año Nuevo",
+          "why": "Una tregua no es la paz, pero da dos días de respiro a la población y permite que muchos prisioneros vuelvan con sus familias.",
+          "word": {
+            "definition": "Pausa acordada en una guerra durante la que no se combate. Puede durar horas, días o más.",
+            "term": "tregua"
+          }
+        },
+        {
+          "id": "conversaciones-eeuu-cuba",
+          "image": {
+            "alt": "El Malecón de La Habana junto al mar, en una foto de archivo",
+            "credit": "Ezarate, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:AvMalecon-LaHabanaCuba-04735.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/AvMalecon-LaHabanaCuba-04735.jpg/960px-AvMalecon-LaHabanaCuba-04735.jpg"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "La Primicia",
+            "url": "https://www.laprimicia.digital/2026/12/trump-dice-que-rubio-habla-diario-cada.html"
+          },
+          "text": "Dos días después del ataque estadounidense contra instalaciones del puerto de La Habana, el presidente Donald Trump aseguró que su secretario de Estado, Marco Rubio, mantiene conversaciones con representantes de Cuba «a diario, cada hora» para transmitir las condiciones de Washington, aunque no quiso decir con quién habla. Trump reunió a líderes de varios países americanos, que firmaron una declaración de apoyo al pueblo cubano. El Gobierno de Cuba, por su parte, ha prometido no «arrodillarse» ante Estados Unidos y sigue negando que preparara una amenaza con drones y misiles.",
+          "title": "Estados Unidos dice que habla con Cuba «a diario, cada hora» tras el ataque a La Habana",
+          "why": "Hablar, aunque sea en secreto, es la vía para que un conflicto entre dos países no siga creciendo.",
+          "word": {
+            "definition": "El trabajo de negociar y hablar entre países para resolver problemas sin usar la fuerza.",
+            "term": "diplomacia"
+          }
+        },
+        {
+          "id": "reptil-jurasico-neutrones",
+          "image": {
+            "alt": "Cráneo fósil de un dinosaurio expuesto en un museo, en una foto de archivo",
+            "credit": "Juan Carlos Fonseca Mata, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Velafrons_coahuilensis_skull.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Velafrons_coahuilensis_skull.jpg/960px-Velafrons_coahuilensis_skull.jpg"
+          },
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "RexMolón",
+            "url": "https://www.rexmolon.es/rexmolon-producciones-noticias-de-generacion-de-contenidos-de-divulgacion-cientifica-y-tecnologica-y-de-innovacion-y-desarrollo/los-neutrones-y-los-rayos-x-sacan-a-la-luz-una-nueva-especie-de-reptil-que-convivi-con-los-dinosaurios-hace-156-millones-de-aos"
+          },
+          "text": "Un fósil hallado en Wyoming, en Estados Unidos, y confundido al principio con una serpiente, ha resultado ser una especie nueva de reptil que vivió hace unos 156 millones de años, junto a los grandes dinosaurios. Los científicos lo han estudiado sin sacarlo de la roca, combinando dos técnicas de imagen: tomografía de neutrones y de rayos X, como hacerle radiografías muy potentes. Lo han llamado Meilynodraco amonamarthi y pertenece a los coristoderos, unos reptiles de agua dulce que sobrevivieron incluso a la desaparición de los dinosaurios.",
+          "title": "Un reptil del Jurásico escondido en una roca, descubierto sin romperla",
+          "why": "Las nuevas técnicas permiten «ver» dentro de las rocas sin destruir fósiles únicos, y así se descubren animales que nadie conocía.",
+          "word": {
+            "definition": "Técnica que crea imágenes del interior de un objeto juntando muchas medidas tomadas desde distintos ángulos, sin abrirlo.",
+            "term": "tomografía"
+          }
+        },
+        {
+          "id": "bisonte-mexico-recuperacion",
+          "image": {
+            "alt": "Un bisonte americano en una pradera, en una foto de archivo",
+            "credit": "Frank Schulenburg, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:American_bison_in_Yellowstone_National_Park.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/American_bison_in_Yellowstone_National_Park.jpg/960px-American_bison_in_Yellowstone_National_Park.jpg"
+          },
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "INFRONTERA.mx",
+            "url": "https://infrontera.mx/2026/12/29/el-bisonte-americano-sale-de-peligro-de-extincion-en-mexico-ya-hay-unos-726/"
+          },
+          "text": "México ha cambiado la categoría del bisonte americano: ya no figura como especie «en peligro de extinción», sino como «sujeta a protección especial». La recuperación empezó en 2009, cuando llegaron 23 bisontes a un rancho de Chihuahua; hoy hay unos 726 repartidos en cuatro manadas de conservación del norte del país. En la reserva El Santuario, cerca de Cuatro Ciénegas, la manada llegada en 2025 ya ha tenido crías, las primeras en ese territorio en más de un siglo.",
+          "title": "El bisonte americano deja de estar en peligro de extinción en México",
+          "why": "Demuestra que una especie casi desaparecida puede recuperarse si se la protege durante años, aunque todavía necesita cuidados.",
+          "word": {
+            "definition": "Volver a llevar una especie a un lugar donde vivía antes y del que había desaparecido.",
+            "term": "reintroducir"
+          }
+        },
+        {
+          "id": "san-silvestre-vallecana-2026",
+          "image": {
+            "alt": "Corredores en una edición anterior de la San Silvestre Vallecana, en una foto de archivo",
+            "credit": "Barcex, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:San_Silvestre_Vallecana_2024_-_241231_173628.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/San_Silvestre_Vallecana_2024_-_241231_173628.jpg/960px-San_Silvestre_Vallecana_2024_-_241231_173628.jpg"
+          },
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "Ayuntamiento de Madrid",
+            "url": "https://diario.madrid.es/puentevallecas/2026/12/29/la-san-silvestre-vallecana-una-carrera-con-alma/"
+          },
+          "text": "Madrid corre esta tarde su carrera de Nochevieja: unos 40.000 aficionados en la prueba popular y 2.000 atletas de élite en la internacional, sobre 10 kilómetros desde Concha Espina hasta Vallecas. La gran novedad es que las corredoras de élite saldrán por primera vez en solitario, a las 19:55, antes que los hombres. La palentina Marta García busca su tercera victoria seguida, algo que ninguna atleta ha logrado, frente a la eslovena Klara Lukan, la primera europea que bajó de 30 minutos en 10 kilómetros. La edición rinde homenaje a Antonio Sabugueiro, fundador de la carrera en 1964.",
+          "title": "42.000 corredores despiden el año en la San Silvestre Vallecana",
+          "why": "Es una de las carreras de fin de año más famosas del mundo, y este año las mujeres abren la prueba de élite con su propia salida.",
+          "word": {
+            "definition": "El grupo de deportistas de más alto nivel en una competición.",
+            "term": "élite"
+          }
+        },
+        {
+          "id": "ano-nuevo-kiribati-primero",
+          "image": {
+            "alt": "La isla de Kiritimati, en Kiribati, vista desde el espacio, en una foto de archivo de la NASA",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kiritimati-EO.jpg",
+            "license": "Dominio público",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Kiritimati-EO.jpg/960px-Kiritimati-EO.jpg"
+          },
+          "section": "Curiosidad",
+          "source": {
+            "name": "MatWeb",
+            "url": "https://www.matweb.cz/es/donde-empieza-antes-2027/"
+          },
+          "text": "El primer lugar habitado en recibir 2027 es Kiritimati, una isla de Kiribati en el océano Pacífico: su medianoche llega a las 11:00 de hoy, hora de la España peninsular, cuando aquí aún es por la mañana. Los últimos en celebrarlo serán Samoa Americana y Niue, mañana a las 12:00 hora peninsular. Entre la primera y la última medianoche pasan 25 horas. Lo más curioso: Samoa y Samoa Americana están a solo unos 130 kilómetros, pero celebran el Año Nuevo con un día entero de diferencia, porque entre ellas pasa la línea de cambio de fecha.",
+          "title": "El Año Nuevo tarda 25 horas en dar la vuelta al mundo",
+          "why": "El calendario no cambia a la vez en todo el planeta: depende de los husos horarios y de una línea imaginaria en el Pacífico.",
+          "word": {
+            "definition": "Línea imaginaria del Pacífico donde cambia el día: al cruzarla, la fecha salta un día adelante o atrás.",
+            "term": "línea de cambio de fecha"
+          }
+        }
+      ],
+      "think": "Si pudieras elegir una tradición de fin de año para tu familia —correr una San Silvestre, adoptar un animal, ver las campanadas de otro país…—, ¿cuál sería y por qué?"
+    },
+    {
       "date": "2026-12-30",
       "quiz": [
         {
@@ -260,516 +518,516 @@
     },
     {
       "date": "2026-12-29",
-      "stories": [
-        {
-          "id": "san-silvestre-colmenar-2026",
-          "section": "Cerca de ti",
-          "title": "Colmenar despide el año corriendo: hoy y mañana se recogen los dorsales de la San Silvestre",
-          "text": "El jueves 31 de diciembre, Colmenar Viejo celebra la undécima edición de su San Silvestre. La prueba de 10 kilómetros sale a las 10:00 y, quince minutos después, la de 6 kilómetros y una marcha popular de la misma distancia para quien prefiera hacerla andando, sin competir. También hay carreras infantiles. La salida está junto al aparcamiento del Polideportivo Martín Colmenarejo y la meta, en la pista de atletismo. Quienes ya tengan plaza pueden recoger su dorsal hoy martes y mañana miércoles en El Ventanal de la Sierra, nunca el día de la prueba.",
-          "why": "Es una forma festiva y saludable de cerrar el año en el pueblo, y la marcha permite participar en familia aunque no se corra.",
-          "word": {
-            "term": "dorsal",
-            "definition": "Número que lleva cada participante en una carrera para identificarle; a veces lleva un chip que registra su tiempo."
-          },
-          "source": {
-            "name": "La Moraleja",
-            "url": "https://www.lamoraleja.com/2026/12/28/san-silvestre-2026-en-madrid-cuatro-municipios-entre-ellos-alcobendas-ya-preparan-sus-carreras-de-nochevieja/2/"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/San_Silvestre_Vallecana_2024_-_241231_182038.jpg/960px-San_Silvestre_Vallecana_2024_-_241231_182038.jpg",
-            "alt": "Corredores de una San Silvestre en Madrid, muchos disfrazados",
-            "credit": "Barcex, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:San_Silvestre_Vallecana_2024_-_241231_182038.jpg",
-            "license": "CC BY-SA 4.0"
-          }
-        },
-        {
-          "id": "docentes-madrid-cabalgata",
-          "section": "Cerca de ti",
-          "title": "Los profesores de Madrid despiden el año con una cabalgata de Reyes anticipada",
-          "text": "Cientos de docentes madrileños recorrieron ayer lunes el Paseo del Prado, desde Cibeles hasta la plaza de España, en una cabalgata de Reyes anticipada con disfraces de duendes, villancicos y un árbol de los deseos por una educación pública de calidad. Llevan 76 días de huelga: piden menos horas lectivas, clases con menos alumnos y una subida de sueldo de 600 euros al mes. Dicen que aún no han conseguido reunirse con las autoridades de la Comunidad de Madrid, que rechazan negociar con el comité de huelga. Han anunciado que seguirán con las movilizaciones en enero.",
-          "why": "La huelga afecta a los colegios e institutos públicos de la región, también a los de Colmenar Viejo, y el conflicto sigue sin acuerdo.",
-          "word": {
-            "term": "ratio",
-            "definition": "En educación, número de alumnos por clase o por profesor. Una ratio más baja significa clases menos llenas."
-          },
-          "source": {
-            "name": "El País",
-            "url": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cibeles_con_Palacio_de_Linares_al_fondo.jpg?width=960",
-            "alt": "La fuente de Cibeles en Madrid, punto de partida de la cabalgata docente",
-            "credit": "Miguel A. Monjas, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Cibeles_con_Palacio_de_Linares_al_fondo.jpg",
-            "license": "CC BY-SA 3.0"
-          }
-        },
-        {
-          "id": "rey-cierra-consultas-29",
-          "section": "España",
-          "title": "El Rey cierra hoy las consultas y propondrá un candidato a presidente del Gobierno",
-          "text": "Felipe VI completa hoy martes la ronda de consultas en el Palacio de la Zarzuela: a las 10:00 recibe a Santiago Abascal, de Vox; a las 11:00, a Francina Armengol, del PSOE, y a las 12:00, a Alberto Núñez Feijóo, del PP, el partido más votado en las elecciones del 29 de noviembre. Vox ha garantizado que sus diputados votarán a favor de la investidura de Feijóo, aunque PP y Vox aún no han cerrado un acuerdo de Gobierno. Después de las reuniones, el Rey comunicará a la presidenta del Congreso el nombre del candidato, y el debate de investidura podría celebrarse en la semana del 11 de enero.",
-          "why": "Es el último paso antes de que el Congreso vote y España tenga un nuevo presidente del Gobierno.",
-          "word": {
-            "term": "mayoría absoluta",
-            "definition": "Más de la mitad de los votos posibles. En el Congreso, con 350 diputados, son 176 votos."
-          },
-          "source": {
-            "name": "En Onda",
-            "url": "https://enonda.es/2026/12/29/abascal-armengol-feijoo-cierran-consultas-rey-investidura-29-diciembre-2026/"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg",
-            "alt": "El rey Felipe VI en un acto oficial",
-            "credit": "Saeima, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
-            "license": "CC BY-SA 2.0"
-          }
-        },
-        {
-          "id": "gripe-pico-enero",
-          "section": "España",
-          "title": "La gripe sigue subiendo y su pico llegará probablemente en la primera quincena de enero",
-          "text": "Los datos del Instituto de Salud Carlos III de la semana del 14 al 20 de diciembre muestran que las infecciones respiratorias subieron mucho en España: 677 casos por cada 100.000 habitantes. La gripe ya supera el umbral epidémico, con una incidencia estimada de 168,6 casos por 100.000 habitantes, casi el doble que la semana anterior, y también aumentan los ingresos en hospitales. Un virólogo citado por Medicina Responsable prevé que el pico llegue en la primera quincena de enero, porque en Navidad pasamos más tiempo en interiores y luego volvemos al colegio y al trabajo.",
-          "why": "Conviene cuidarse estos días de reuniones: ventilar, lavarse las manos y quedarse en casa si se está enfermo ayuda a no contagiar a los demás, sobre todo a los abuelos.",
-          "word": {
-            "term": "umbral epidémico",
-            "definition": "Nivel de casos a partir del cual se considera que una enfermedad está circulando más de lo habitual y puede seguir creciendo."
-          },
-          "source": {
-            "name": "Medicina Responsable, con datos del Instituto de Salud Carlos III",
-            "url": "https://medicinaresponsable.com/enfermedades/espana-acerca-pico-gripe-primera-quincena-enero"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EM_of_influenza_virus.jpg?width=960",
-            "alt": "Virus de la gripe vistos con un microscopio electrónico",
-            "credit": "Cynthia Goldsmith / CDC, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:EM_of_influenza_virus.jpg",
-            "license": "Dominio público"
-          }
-        },
-        {
-          "id": "eeuu-cuba-onu",
-          "section": "Mundo",
-          "title": "Estados Unidos ataca el puerto de La Habana y la ONU se reúne hoy de urgencia",
-          "text": "En la madrugada del lunes, aviones de Estados Unidos bombardearon instalaciones del puerto de La Habana, la capital de Cuba. El presidente Donald Trump dijo que el objetivo era un programa cubano de drones y misiles; el Gobierno cubano lo niega, califica el ataque de injustificado y ha roto las relaciones diplomáticas con Estados Unidos. Según La Habana, una persona resultó herida. El secretario general de la ONU, António Guterres, ha pedido la máxima contención, y hoy martes el Consejo de Seguridad se reúne de urgencia, a petición de Rusia y China, para tratar la crisis.",
-          "why": "Es la primera acción militar directa de Estados Unidos contra Cuba en décadas y puede afectar a toda la región del Caribe; por eso la ONU intenta evitar que el conflicto crezca.",
-          "word": {
-            "term": "relaciones diplomáticas",
-            "definition": "Vínculos oficiales entre dos países, con embajadas y embajadores. Romperlas significa dejar de tratarse oficialmente."
-          },
-          "source": {
-            "name": "CNN en Español",
-            "url": "https://cnnespanol.cnn.com/2026/12/28/mundo/estados-unidos-lanza-un-ataque-contra-cuba-trax?cid=external-feeds_iluminar_meta"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Havana_Port_(40389777970).jpg?width=960",
-            "alt": "Vista tranquila del puerto de La Habana, en una foto de archivo",
-            "credit": "kuhnmi, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
-            "license": "CC BY 2.0"
-          }
-        },
-        {
-          "id": "guatemala-30-anos-paz",
-          "section": "Mundo",
-          "title": "Guatemala celebra hoy 30 años del acuerdo que puso fin a su guerra",
-          "text": "Hoy martes, Guatemala conmemora 30 años de la firma de los Acuerdos de Paz, el 29 de diciembre de 1996, que pusieron fin a 36 años de conflicto armado interno. El Palacio Nacional de la Cultura, donde se firmaron, acoge exposiciones de fotografía, diálogos, el cambio de la Rosa de la Paz y un acto con el presidente Bernardo Arévalo y artistas del país, con actividades gratuitas abiertas a toda la población. También habrá celebraciones en Cobán. Los organizadores recuerdan que quedan tareas pendientes, como buscar a las personas desaparecidas y cumplir los compromisos con los pueblos indígenas.",
-          "why": "Firmar la paz fue solo el principio: 30 años después, el país sigue trabajando para que la paz sea justa y llegue a todas las personas.",
-          "word": {
-            "term": "conmemorar",
-            "definition": "Recordar un hecho importante con actos especiales en su aniversario."
-          },
-          "source": {
-            "name": "Agencia Guatemalteca de Noticias (AGN)",
-            "url": "https://agn.gt/estas-seran-las-actividades-que-se-lleven-a-cabo-por-los-30-anos-de-los-acuerdos-de-paz"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_%282%29.jpg/960px-20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_%282%29.jpg",
-            "alt": "El Palacio Nacional de la Cultura de Guatemala, donde se firmó la paz",
-            "credit": "Gobierno de Guatemala, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_(2).jpg",
-            "license": "Dominio público"
-          }
-        },
-        {
-          "id": "tercera-caminata-espacial",
-          "section": "Ciencia y tecnología",
-          "title": "Tercera caminata espacial hoy para terminar de reparar la Estación Espacial",
-          "text": "Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, salen hoy martes por tercera vez en seis días fuera de la Estación Espacial Internacional, a partir de las 13:30, hora de España peninsular. El domingo instalaron la bomba de repuesto del sistema de refrigeración, que ya pasó su primera prueba. Hoy les toca conectar los cuatro tubos por los que circula el líquido refrigerante y guardar la bomba averiada en su sitio definitivo. Mientras tanto, la estación funciona con el otro circuito de refrigeración y la tripulación está a salvo.",
-          "why": "Con los dos circuitos funcionando, la estación recupera su sistema de reserva: si uno falla, el otro puede seguir enfriando los equipos.",
-          "word": {
-            "term": "circuito",
-            "definition": "Recorrido cerrado por el que circula algo, como la electricidad o un líquido, y vuelve al punto de partida."
-          },
-          "source": {
-            "name": "Phys.org, con información de la NASA",
-            "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
-            "alt": "La Estación Espacial Internacional vista desde una nave",
-            "credit": "NASA, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
-            "license": "Dominio público"
-          }
-        },
-        {
-          "id": "rana-voladora-celebes",
-          "section": "Naturaleza y animales",
-          "title": "Una rana «voladora» nueva pone sus huevos en gelatina en una montaña de Indonesia",
-          "text": "Científicos de Indonesia y de la Universidad de California en Davis han descrito una especie nueva de rana voladora, Rhacophorus kurniatiae, en las montañas Mekongga de la isla de Célebes, a 1.876 metros de altura. Es verde, mide unos 5 centímetros y planea entre ramas con sus grandes pies palmeados, como si volara. Lo más sorprendente es cómo pone los huevos: en una masa gelatinosa sobre la vegetación, cerca del agua, algo nunca visto en las ranas voladoras de Célebes, que suelen hacer nidos de espuma. La encontraron en 2011, pero describirla ha llevado 15 años. Solo se conoce de un lago de montaña, y su nombre honra a la herpetóloga indonesia Hellen Kurniati.",
-          "why": "Cada especie nueva que se descubre ayuda a proteger su hogar: esta zona podría convertirse en parque nacional.",
-          "word": {
-            "term": "herpetóloga",
-            "definition": "Científica que estudia los anfibios y los reptiles, como las ranas, las serpientes y los lagartos."
-          },
-          "source": {
-            "name": "Mongabay",
-            "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhacophorus_nigropalmatus.jpg?width=960",
-            "alt": "Una rana voladora de Wallace, pariente cercana de la especie recién descrita",
-            "credit": "Rushenb, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rhacophorus_nigropalmatus.jpg",
-            "license": "CC BY-SA 4.0"
-          }
-        },
-        {
-          "id": "concierto-ano-nuevo-viena",
-          "section": "Cultura y deporte",
-          "title": "El Concierto de Año Nuevo de Viena homenajeará a Josef Strauss con un coro de niñas",
-          "text": "El 1 de enero a las 11:15, la Orquesta Filarmónica de Viena dará su tradicional Concierto de Año Nuevo en la Sala Dorada del Musikverein, dirigido por primera vez por Tugan Sokhiev. El programa homenajea a Josef Strauss en el bicentenario de su nacimiento, con valses y polcas de la familia Strauss y obras de Chaikovski y de la compositora Cécile Chaminade. Participará el coro de niñas de Viena en dos piezas. En España se podrá ver en directo en La 1 y RTVE Play, y como siempre terminará con «El Danubio azul» y la «Marcha Radetzky», con el público marcando el ritmo con palmas.",
-          "why": "Es uno de los conciertos más vistos del mundo y una tradición de Año Nuevo en muchas casas; este año, además, cantan niñas.",
-          "word": {
-            "term": "bicentenario",
-            "definition": "Aniversario número 200 de un hecho, como el nacimiento de una persona."
-          },
-          "source": {
-            "name": "Beckmesser",
-            "url": "https://www.beckmesser.com/concierto-de-ano-nuevo-recibe-2027-desde-viena/"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Musikverein_Goldener_Saal.jpg?width=960",
-            "alt": "La Sala Dorada del Musikverein de Viena, donde se celebra el concierto",
-            "credit": "Clemens Pfeiffer, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Musikverein_Goldener_Saal.jpg",
-            "license": "CC BY-SA 3.0"
-          }
-        },
-        {
-          "id": "muerdago-record-guinness",
-          "section": "Curiosidad",
-          "title": "El muérdago de Navidad entra en el Guinness: su ADN es 30 veces mayor que el tuyo",
-          "text": "El muérdago europeo, la planta de hojas verdes y frutos blancos típica de la Navidad, ha conseguido un récord Guinness: los científicos han reconstruido su genoma completo, con unos 94.000 millones de «letras» de ADN, más de 30 veces el tamaño del genoma humano. En cada célula de la planta hay unos 60 metros de ADN; desenrollado, superaría la altura de la torre de Pisa. Eso no significa que sea 30 veces más compleja: apenas tiene 1,5 veces más genes que nosotros, porque gran parte de su ADN son secuencias repetidas. El trabajo, del proyecto Darwin Tree of Life, se anunció el 23 de diciembre.",
-          "why": "Tener el genoma completo de una especie ayuda a entender cómo evoluciona y cómo se adapta a su entorno.",
-          "word": {
-            "term": "genoma",
-            "definition": "Conjunto completo de instrucciones genéticas de un ser vivo, guardadas en su ADN."
-          },
-          "source": {
-            "name": "Gizmodo en español",
-            "url": "https://es.gizmodo.com/una-planta-navidena-tiene-30-veces-mas-adn-que-los-humanos-y-acaba-de-conseguir-un-record-guinness-2000280005"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viscum_album_004.jpg?width=960",
-            "alt": "Muérdago europeo con sus frutos blancos creciendo sobre un árbol",
-            "credit": "H. Zell, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Viscum_album_004.jpg",
-            "license": "CC BY-SA 3.0"
-          }
-        }
-      ],
       "quiz": [
         {
-          "question": "¿A qué hora sale la prueba de 10 kilómetros de la San Silvestre de Colmenar Viejo?",
+          "answer": 0,
+          "explanation": "Sale a las 10:00 del jueves 31; quince minutos después salen la prueba de 6 kilómetros y la marcha popular.",
           "options": [
             "A las 10:00 del 31 de diciembre",
             "A las 18:00 del 31 de diciembre",
             "A las 10:00 del 1 de enero"
           ],
-          "answer": 0,
-          "explanation": "Sale a las 10:00 del jueves 31; quince minutos después salen la prueba de 6 kilómetros y la marcha popular."
+          "question": "¿A qué hora sale la prueba de 10 kilómetros de la San Silvestre de Colmenar Viejo?"
         },
         {
-          "question": "¿Qué les falta hoy a los astronautas para terminar la reparación de la Estación Espacial?",
+          "answer": 1,
+          "explanation": "La bomba de repuesto ya está instalada y probada; hoy conectan los tubos en la tercera caminata espacial.",
           "options": [
             "Cambiar las placas solares",
             "Conectar los cuatro tubos del líquido refrigerante",
             "Pintar la estación"
           ],
-          "answer": 1,
-          "explanation": "La bomba de repuesto ya está instalada y probada; hoy conectan los tubos en la tercera caminata espacial."
+          "question": "¿Qué les falta hoy a los astronautas para terminar la reparación de la Estación Espacial?"
         },
         {
-          "question": "¿Cuántas veces mayor que el genoma humano es el del muérdago europeo?",
+          "answer": 1,
+          "explanation": "Tiene unos 94.000 millones de letras de ADN, más de 30 veces el tamaño del genoma humano, aunque apenas tiene 1,5 veces más genes.",
           "options": [
             "Unas 3 veces",
             "Unas 30 veces",
             "Unas 300 veces"
           ],
-          "answer": 1,
-          "explanation": "Tiene unos 94.000 millones de letras de ADN, más de 30 veces el tamaño del genoma humano, aunque apenas tiene 1,5 veces más genes."
+          "question": "¿Cuántas veces mayor que el genoma humano es el del muérdago europeo?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "san-silvestre-colmenar-2026",
+          "image": {
+            "alt": "Corredores de una San Silvestre en Madrid, muchos disfrazados",
+            "credit": "Barcex, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:San_Silvestre_Vallecana_2024_-_241231_182038.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/San_Silvestre_Vallecana_2024_-_241231_182038.jpg/960px-San_Silvestre_Vallecana_2024_-_241231_182038.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "La Moraleja",
+            "url": "https://www.lamoraleja.com/2026/12/28/san-silvestre-2026-en-madrid-cuatro-municipios-entre-ellos-alcobendas-ya-preparan-sus-carreras-de-nochevieja/2/"
+          },
+          "text": "El jueves 31 de diciembre, Colmenar Viejo celebra la undécima edición de su San Silvestre. La prueba de 10 kilómetros sale a las 10:00 y, quince minutos después, la de 6 kilómetros y una marcha popular de la misma distancia para quien prefiera hacerla andando, sin competir. También hay carreras infantiles. La salida está junto al aparcamiento del Polideportivo Martín Colmenarejo y la meta, en la pista de atletismo. Quienes ya tengan plaza pueden recoger su dorsal hoy martes y mañana miércoles en El Ventanal de la Sierra, nunca el día de la prueba.",
+          "title": "Colmenar despide el año corriendo: hoy y mañana se recogen los dorsales de la San Silvestre",
+          "why": "Es una forma festiva y saludable de cerrar el año en el pueblo, y la marcha permite participar en familia aunque no se corra.",
+          "word": {
+            "definition": "Número que lleva cada participante en una carrera para identificarle; a veces lleva un chip que registra su tiempo.",
+            "term": "dorsal"
+          }
+        },
+        {
+          "id": "docentes-madrid-cabalgata",
+          "image": {
+            "alt": "La fuente de Cibeles en Madrid, punto de partida de la cabalgata docente",
+            "credit": "Miguel A. Monjas, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Cibeles_con_Palacio_de_Linares_al_fondo.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Cibeles_con_Palacio_de_Linares_al_fondo.jpg?width=960"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/educacion/2026-12-28/los-docentes-madrilenos-en-huelga-despiden-el-ano-con-una-cabalgata-la-lucha-por-la-educacion-publica-no-descansa-ni-en-vacaciones.html"
+          },
+          "text": "Cientos de docentes madrileños recorrieron ayer lunes el Paseo del Prado, desde Cibeles hasta la plaza de España, en una cabalgata de Reyes anticipada con disfraces de duendes, villancicos y un árbol de los deseos por una educación pública de calidad. Llevan 76 días de huelga: piden menos horas lectivas, clases con menos alumnos y una subida de sueldo de 600 euros al mes. Dicen que aún no han conseguido reunirse con las autoridades de la Comunidad de Madrid, que rechazan negociar con el comité de huelga. Han anunciado que seguirán con las movilizaciones en enero.",
+          "title": "Los profesores de Madrid despiden el año con una cabalgata de Reyes anticipada",
+          "why": "La huelga afecta a los colegios e institutos públicos de la región, también a los de Colmenar Viejo, y el conflicto sigue sin acuerdo.",
+          "word": {
+            "definition": "En educación, número de alumnos por clase o por profesor. Una ratio más baja significa clases menos llenas.",
+            "term": "ratio"
+          }
+        },
+        {
+          "id": "rey-cierra-consultas-29",
+          "image": {
+            "alt": "El rey Felipe VI en un acto oficial",
+            "credit": "Saeima, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
+            "license": "CC BY-SA 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "En Onda",
+            "url": "https://enonda.es/2026/12/29/abascal-armengol-feijoo-cierran-consultas-rey-investidura-29-diciembre-2026/"
+          },
+          "text": "Felipe VI completa hoy martes la ronda de consultas en el Palacio de la Zarzuela: a las 10:00 recibe a Santiago Abascal, de Vox; a las 11:00, a Francina Armengol, del PSOE, y a las 12:00, a Alberto Núñez Feijóo, del PP, el partido más votado en las elecciones del 29 de noviembre. Vox ha garantizado que sus diputados votarán a favor de la investidura de Feijóo, aunque PP y Vox aún no han cerrado un acuerdo de Gobierno. Después de las reuniones, el Rey comunicará a la presidenta del Congreso el nombre del candidato, y el debate de investidura podría celebrarse en la semana del 11 de enero.",
+          "title": "El Rey cierra hoy las consultas y propondrá un candidato a presidente del Gobierno",
+          "why": "Es el último paso antes de que el Congreso vote y España tenga un nuevo presidente del Gobierno.",
+          "word": {
+            "definition": "Más de la mitad de los votos posibles. En el Congreso, con 350 diputados, son 176 votos.",
+            "term": "mayoría absoluta"
+          }
+        },
+        {
+          "id": "gripe-pico-enero",
+          "image": {
+            "alt": "Virus de la gripe vistos con un microscopio electrónico",
+            "credit": "Cynthia Goldsmith / CDC, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:EM_of_influenza_virus.jpg",
+            "license": "Dominio público",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/EM_of_influenza_virus.jpg?width=960"
+          },
+          "section": "España",
+          "source": {
+            "name": "Medicina Responsable, con datos del Instituto de Salud Carlos III",
+            "url": "https://medicinaresponsable.com/enfermedades/espana-acerca-pico-gripe-primera-quincena-enero"
+          },
+          "text": "Los datos del Instituto de Salud Carlos III de la semana del 14 al 20 de diciembre muestran que las infecciones respiratorias subieron mucho en España: 677 casos por cada 100.000 habitantes. La gripe ya supera el umbral epidémico, con una incidencia estimada de 168,6 casos por 100.000 habitantes, casi el doble que la semana anterior, y también aumentan los ingresos en hospitales. Un virólogo citado por Medicina Responsable prevé que el pico llegue en la primera quincena de enero, porque en Navidad pasamos más tiempo en interiores y luego volvemos al colegio y al trabajo.",
+          "title": "La gripe sigue subiendo y su pico llegará probablemente en la primera quincena de enero",
+          "why": "Conviene cuidarse estos días de reuniones: ventilar, lavarse las manos y quedarse en casa si se está enfermo ayuda a no contagiar a los demás, sobre todo a los abuelos.",
+          "word": {
+            "definition": "Nivel de casos a partir del cual se considera que una enfermedad está circulando más de lo habitual y puede seguir creciendo.",
+            "term": "umbral epidémico"
+          }
+        },
+        {
+          "id": "eeuu-cuba-onu",
+          "image": {
+            "alt": "Vista tranquila del puerto de La Habana, en una foto de archivo",
+            "credit": "kuhnmi, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Havana_Port_(40389777970).jpg",
+            "license": "CC BY 2.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Havana_Port_(40389777970).jpg?width=960"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "CNN en Español",
+            "url": "https://cnnespanol.cnn.com/2026/12/28/mundo/estados-unidos-lanza-un-ataque-contra-cuba-trax?cid=external-feeds_iluminar_meta"
+          },
+          "text": "En la madrugada del lunes, aviones de Estados Unidos bombardearon instalaciones del puerto de La Habana, la capital de Cuba. El presidente Donald Trump dijo que el objetivo era un programa cubano de drones y misiles; el Gobierno cubano lo niega, califica el ataque de injustificado y ha roto las relaciones diplomáticas con Estados Unidos. Según La Habana, una persona resultó herida. El secretario general de la ONU, António Guterres, ha pedido la máxima contención, y hoy martes el Consejo de Seguridad se reúne de urgencia, a petición de Rusia y China, para tratar la crisis.",
+          "title": "Estados Unidos ataca el puerto de La Habana y la ONU se reúne hoy de urgencia",
+          "why": "Es la primera acción militar directa de Estados Unidos contra Cuba en décadas y puede afectar a toda la región del Caribe; por eso la ONU intenta evitar que el conflicto crezca.",
+          "word": {
+            "definition": "Vínculos oficiales entre dos países, con embajadas y embajadores. Romperlas significa dejar de tratarse oficialmente.",
+            "term": "relaciones diplomáticas"
+          }
+        },
+        {
+          "id": "guatemala-30-anos-paz",
+          "image": {
+            "alt": "El Palacio Nacional de la Cultura de Guatemala, donde se firmó la paz",
+            "credit": "Gobierno de Guatemala, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_(2).jpg",
+            "license": "Dominio público",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_%282%29.jpg/960px-20230914_GG_IZADA_DE_LA_BANDERA_NACIONAL_1_%282%29.jpg"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "Agencia Guatemalteca de Noticias (AGN)",
+            "url": "https://agn.gt/estas-seran-las-actividades-que-se-lleven-a-cabo-por-los-30-anos-de-los-acuerdos-de-paz"
+          },
+          "text": "Hoy martes, Guatemala conmemora 30 años de la firma de los Acuerdos de Paz, el 29 de diciembre de 1996, que pusieron fin a 36 años de conflicto armado interno. El Palacio Nacional de la Cultura, donde se firmaron, acoge exposiciones de fotografía, diálogos, el cambio de la Rosa de la Paz y un acto con el presidente Bernardo Arévalo y artistas del país, con actividades gratuitas abiertas a toda la población. También habrá celebraciones en Cobán. Los organizadores recuerdan que quedan tareas pendientes, como buscar a las personas desaparecidas y cumplir los compromisos con los pueblos indígenas.",
+          "title": "Guatemala celebra hoy 30 años del acuerdo que puso fin a su guerra",
+          "why": "Firmar la paz fue solo el principio: 30 años después, el país sigue trabajando para que la paz sea justa y llegue a todas las personas.",
+          "word": {
+            "definition": "Recordar un hecho importante con actos especiales en su aniversario.",
+            "term": "conmemorar"
+          }
+        },
+        {
+          "id": "tercera-caminata-espacial",
+          "image": {
+            "alt": "La Estación Espacial Internacional vista desde una nave",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+            "license": "Dominio público",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg"
+          },
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "Phys.org, con información de la NASA",
+            "url": "https://phys.org/news/2026-12-iss-astronauts-partially-cooling-spacewalk.html"
+          },
+          "text": "Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, salen hoy martes por tercera vez en seis días fuera de la Estación Espacial Internacional, a partir de las 13:30, hora de España peninsular. El domingo instalaron la bomba de repuesto del sistema de refrigeración, que ya pasó su primera prueba. Hoy les toca conectar los cuatro tubos por los que circula el líquido refrigerante y guardar la bomba averiada en su sitio definitivo. Mientras tanto, la estación funciona con el otro circuito de refrigeración y la tripulación está a salvo.",
+          "title": "Tercera caminata espacial hoy para terminar de reparar la Estación Espacial",
+          "why": "Con los dos circuitos funcionando, la estación recupera su sistema de reserva: si uno falla, el otro puede seguir enfriando los equipos.",
+          "word": {
+            "definition": "Recorrido cerrado por el que circula algo, como la electricidad o un líquido, y vuelve al punto de partida.",
+            "term": "circuito"
+          }
+        },
+        {
+          "id": "rana-voladora-celebes",
+          "image": {
+            "alt": "Una rana voladora de Wallace, pariente cercana de la especie recién descrita",
+            "credit": "Rushenb, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rhacophorus_nigropalmatus.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Rhacophorus_nigropalmatus.jpg?width=960"
+          },
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "Mongabay",
+            "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/"
+          },
+          "text": "Científicos de Indonesia y de la Universidad de California en Davis han descrito una especie nueva de rana voladora, Rhacophorus kurniatiae, en las montañas Mekongga de la isla de Célebes, a 1.876 metros de altura. Es verde, mide unos 5 centímetros y planea entre ramas con sus grandes pies palmeados, como si volara. Lo más sorprendente es cómo pone los huevos: en una masa gelatinosa sobre la vegetación, cerca del agua, algo nunca visto en las ranas voladoras de Célebes, que suelen hacer nidos de espuma. La encontraron en 2011, pero describirla ha llevado 15 años. Solo se conoce de un lago de montaña, y su nombre honra a la herpetóloga indonesia Hellen Kurniati.",
+          "title": "Una rana «voladora» nueva pone sus huevos en gelatina en una montaña de Indonesia",
+          "why": "Cada especie nueva que se descubre ayuda a proteger su hogar: esta zona podría convertirse en parque nacional.",
+          "word": {
+            "definition": "Científica que estudia los anfibios y los reptiles, como las ranas, las serpientes y los lagartos.",
+            "term": "herpetóloga"
+          }
+        },
+        {
+          "id": "concierto-ano-nuevo-viena",
+          "image": {
+            "alt": "La Sala Dorada del Musikverein de Viena, donde se celebra el concierto",
+            "credit": "Clemens Pfeiffer, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Musikverein_Goldener_Saal.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Musikverein_Goldener_Saal.jpg?width=960"
+          },
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "Beckmesser",
+            "url": "https://www.beckmesser.com/concierto-de-ano-nuevo-recibe-2027-desde-viena/"
+          },
+          "text": "El 1 de enero a las 11:15, la Orquesta Filarmónica de Viena dará su tradicional Concierto de Año Nuevo en la Sala Dorada del Musikverein, dirigido por primera vez por Tugan Sokhiev. El programa homenajea a Josef Strauss en el bicentenario de su nacimiento, con valses y polcas de la familia Strauss y obras de Chaikovski y de la compositora Cécile Chaminade. Participará el coro de niñas de Viena en dos piezas. En España se podrá ver en directo en La 1 y RTVE Play, y como siempre terminará con «El Danubio azul» y la «Marcha Radetzky», con el público marcando el ritmo con palmas.",
+          "title": "El Concierto de Año Nuevo de Viena homenajeará a Josef Strauss con un coro de niñas",
+          "why": "Es uno de los conciertos más vistos del mundo y una tradición de Año Nuevo en muchas casas; este año, además, cantan niñas.",
+          "word": {
+            "definition": "Aniversario número 200 de un hecho, como el nacimiento de una persona.",
+            "term": "bicentenario"
+          }
+        },
+        {
+          "id": "muerdago-record-guinness",
+          "image": {
+            "alt": "Muérdago europeo con sus frutos blancos creciendo sobre un árbol",
+            "credit": "H. Zell, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Viscum_album_004.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Viscum_album_004.jpg?width=960"
+          },
+          "section": "Curiosidad",
+          "source": {
+            "name": "Gizmodo en español",
+            "url": "https://es.gizmodo.com/una-planta-navidena-tiene-30-veces-mas-adn-que-los-humanos-y-acaba-de-conseguir-un-record-guinness-2000280005"
+          },
+          "text": "El muérdago europeo, la planta de hojas verdes y frutos blancos típica de la Navidad, ha conseguido un récord Guinness: los científicos han reconstruido su genoma completo, con unos 94.000 millones de «letras» de ADN, más de 30 veces el tamaño del genoma humano. En cada célula de la planta hay unos 60 metros de ADN; desenrollado, superaría la altura de la torre de Pisa. Eso no significa que sea 30 veces más compleja: apenas tiene 1,5 veces más genes que nosotros, porque gran parte de su ADN son secuencias repetidas. El trabajo, del proyecto Darwin Tree of Life, se anunció el 23 de diciembre.",
+          "title": "El muérdago de Navidad entra en el Guinness: su ADN es 30 veces mayor que el tuyo",
+          "why": "Tener el genoma completo de una especie ayuda a entender cómo evoluciona y cómo se adapta a su entorno.",
+          "word": {
+            "definition": "Conjunto completo de instrucciones genéticas de un ser vivo, guardadas en su ADN.",
+            "term": "genoma"
+          }
         }
       ],
       "think": "Guatemala celebra 30 años de paz y, a la vez, hay países en conflicto. ¿Qué crees que hace falta, además de firmar un acuerdo, para que la paz dure de verdad?"
     },
     {
       "date": "2026-12-28",
-      "stories": [
-        {
-          "id": "laboratorio-colores-colmenar",
-          "section": "Cerca de ti",
-          "title": "Hoy en Colmenar: un laboratorio de colores para mezclar arte y ciencia",
-          "text": "Este lunes 28 de diciembre, las actividades de Navidad de Colmenar Viejo incluyen el «Laboratorio de colores», un taller-espectáculo con experimentos que combinan arte y ciencia. Hay un grupo para familias con niños de 3 a 6 años, de 17:15 a 18:15, y otro para niños de 6 a 12 años, de 18:30 a 19:30. El Ayuntamiento avisa de que algunos grupos de las actividades navideñas ya están completos, así que conviene comprobar la inscripción antes de ir.",
-          "why": "Es un plan cercano para las vacaciones y una forma divertida de ver que la ciencia también sirve para crear colores y efectos sorprendentes.",
-          "word": {
-            "term": "experimento",
-            "definition": "Prueba que se hace para observar qué ocurre y aprender de ello; si se repite en las mismas condiciones, debería dar un resultado parecido."
-          },
-          "source": {
-            "name": "Ayuntamiento de Colmenar Viejo",
-            "url": "https://colmenarviejo.com/ayuntamiento/concejalias/familia-mayores-juventud-e-infancia/juventud-e-infancia/fines-de-semana/inscripciones-a-las-actividades-de-navidad-2026"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG",
-            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
-            "credit": "Asqueladd, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
-            "license": "CC BY-SA 3.0"
-          }
-        },
-        {
-          "id": "plaza-cortes-cervantes",
-          "section": "Cerca de ti",
-          "title": "La plaza de las Cortes de Madrid estrena banco de granito y la firma de Cervantes",
-          "text": "La plaza de las Cortes, junto al Congreso de los Diputados y a la entrada del barrio de las Letras, ha terminado su reforma. Las jardineras provisionales que llevaban allí desde 2010 se han sustituido por un banco corrido de granito que protege el desnivel con la Carrera de San Jerónimo y permite sentarse mirando hacia la plaza. También se han ajardinado los parterres y se ha colocado en el suelo, en latón, la firma de Miguel de Cervantes, justo donde estuvo su estatua entre 1835 y 2009. Un código QR cuenta la historia de la estatua y de la cápsula del tiempo encontrada en las obras de 2009.",
-          "why": "La plaza es más accesible y segura para pasear, y de paso se convierte en una pequeña lección de historia y literatura al aire libre.",
-          "word": {
-            "term": "cápsula del tiempo",
-            "definition": "Caja o recipiente que se entierra con objetos de una época para que personas del futuro los descubran y sepan cómo se vivía entonces."
-          },
-          "source": {
-            "name": "MadridPress, con información del Ayuntamiento de Madrid",
-            "url": "https://madridpress.com/art/352767/el-ayuntamiento-concluye-las-obras-de-mejora-de-la-accesibilidad-y-la-seguridad-de-la-plaza-de-las-cortes"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Plaza_de_las_Cortes.jpg/960px-Plaza_de_las_Cortes.jpg",
-            "alt": "La plaza de las Cortes de Madrid, junto al Congreso de los Diputados",
-            "credit": "Discasto, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Plaza_de_las_Cortes.jpg",
-            "license": "CC BY"
-          }
-        },
-        {
-          "id": "rey-ronda-consultas-lunes",
-          "section": "España",
-          "title": "El Rey empieza hoy la ronda de consultas para proponer presidente del Gobierno",
-          "text": "Felipe VI recibe hoy lunes en el Palacio de la Zarzuela a representantes de seis formaciones políticas, empezando por Cristina Ibarrola, de UPN, y siguiendo con Coalición Canaria, Municipalistas Primero Canarias, el PNV, Compromís y Frente Amplio. Mañana martes será el turno de Vox, el PSOE y el PP. Cinco formaciones han decidido no acudir. Después de escuchar a todos, el Rey propondrá un candidato a la Presidencia del Gobierno, que tendrá que superar la votación de investidura en el Congreso, probablemente a mediados de enero.",
-          "why": "Es el procedimiento que marca la Constitución tras las elecciones del 29 de noviembre: primero se escucha a los partidos y después el Congreso decide.",
-          "word": {
-            "term": "ronda de consultas",
-            "definition": "Reuniones del Rey con los representantes de los partidos para conocer a quién apoya cada uno antes de proponer un candidato a presidente del Gobierno."
-          },
-          "source": {
-            "name": "El País",
-            "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg",
-            "alt": "El rey Felipe VI en un acto oficial",
-            "credit": "Saeima, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
-            "license": "CC BY-SA 2.0"
-          }
-        },
-        {
-          "id": "dana-posible-28-29",
-          "section": "España",
-          "title": "La AEMET vigila una posible DANA entre hoy y mañana",
-          "text": "La Agencia Estatal de Meteorología contempla que entre este lunes 28 y el martes 29 podría formarse una DANA, una bolsa de aire frío en altura, con lluvias localmente intensas en el litoral mediterráneo, el entorno del mar de Alborán y el oeste de Andalucía. La propia AEMET advierte de que la previsión aún no está cerrada: pequeños cambios en la posición del aire frío pueden cambiar mucho dónde y cuánto llueve. Hacia Nochevieja podrían llegar nuevos frentes por el norte, con nieve en las cordilleras.",
-          "why": "Si tu familia viaja estos días, sobre todo por el Mediterráneo o el sur, conviene mirar la previsión actualizada antes de salir.",
-          "word": {
-            "term": "DANA",
-            "definition": "Depresión aislada en niveles altos: una bolsa de aire frío que se separa de la circulación general y puede dejar lluvias intensas en poco tiempo."
-          },
-          "source": {
-            "name": "Meteorología en Red, con datos de la AEMET",
-            "url": "https://www.meteorologiaenred.com/la-aemet-avisa-una-dana-podria-llegar-entre-el-28-y-el-29-de-diciembre-con-lluvias-fuertes-en-el-mediterraneo.html"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg",
-            "alt": "Montañas nevadas en invierno",
-            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
-            "license": "CC BY-SA 4.0"
-          }
-        },
-        {
-          "id": "serbia-resultado-estudiantil",
-          "section": "Mundo",
-          "title": "Un profesor de Química gana las elecciones presidenciales de Serbia",
-          "text": "Radomir Saicic, profesor de Química de 65 años y candidato de la Lista Estudiantil, ganó el domingo las elecciones presidenciales de Serbia con alrededor del 83 % de los votos, según las primeras proyecciones, todavía pendientes de confirmación oficial. La participación fue baja, de poco más de un tercio del censo. El movimiento impulsado por estudiantes ya había ganado las elecciones parlamentarias de octubre. En Serbia, el presidente tiene un papel sobre todo representativo: la mayor parte del poder la tiene el Gobierno, que aún está por formarse.",
-          "why": "Muestra cómo las protestas de estudiantes contra la corrupción han cambiado la política de un país en poco más de un año.",
-          "word": {
-            "term": "proyección",
-            "definition": "Estimación del resultado de unas elecciones a partir de los votos ya contados o de una muestra; no es todavía el resultado oficial."
-          },
-          "source": {
-            "name": "El País, con datos de Reuters",
-            "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
-            "alt": "El Parlamento de Serbia en Belgrado",
-            "credit": "George M. Groutas, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
-            "license": "CC BY 2.0"
-          }
-        },
-        {
-          "id": "cortina-burbujas-plastico",
-          "section": "Mundo",
-          "title": "Una cortina de burbujas atrapa plástico en los ríos antes de que llegue al mar",
-          "text": "En Ámsterdam y en otros lugares de Países Bajos y Portugal funciona una idea sencilla: un tubo con agujeros en el fondo del canal suelta aire y crea una cortina de burbujas. La corriente empuja el plástico hacia la superficie y hacia un punto de recogida en la orilla, mientras los peces y los barcos pueden pasar. En las pruebas, el sistema capturó alrededor del 86 % del material flotante de ensayo, y en Ámsterdam ya se han recogido más de un millón de trozos de plástico. Eso sí, los expertos recuerdan que lo más importante sigue siendo que el plástico no llegue al río.",
-          "why": "Gran parte del plástico del océano llega por los ríos, así que atraparlo antes, cerca de las ciudades, es más fácil que recogerlo en el mar.",
-          "word": {
-            "term": "microplásticos",
-            "definition": "Trozos de plástico muy pequeños, a veces de menos de un milímetro, que pueden dañar a los animales que los tragan."
-          },
-          "source": {
-            "name": "QuintaEarth",
-            "url": "https://www.quintaearth.com/stories/the-great-bubble-barrier-bubble-barrier"
-          },
-          "image": {
-            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubble_Barrier_Amsterdam.jpg?width=960",
-            "alt": "La cortina de burbujas en un canal de Ámsterdam",
-            "credit": "The Great Bubble Barrier, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Bubble_Barrier_Amsterdam.jpg",
-            "license": "CC BY-SA 4.0"
-          }
-        },
-        {
-          "id": "caminata-espacial-completada",
-          "section": "Ciencia y tecnología",
-          "title": "Los astronautas instalan la bomba de repuesto en la Estación Espacial",
-          "text": "Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, completaron el domingo una caminata espacial de seis horas y nueve minutos fuera de la Estación Espacial Internacional. Consiguieron soltar la conexión que estaba atascada, retirar la bomba averiada del sistema de refrigeración e instalar la de repuesto, cuyos motores se probaron con éxito desde tierra. Aún falta conectar los cuatro tubos por los que circula el líquido refrigerante: eso se hará en una tercera caminata, prevista no antes del martes 29.",
-          "why": "La estación necesita deshacerse del calor de sus equipos; reparar el circuito devuelve al sistema su reserva de seguridad.",
-          "word": {
-            "term": "refrigerante",
-            "definition": "Líquido o gas que circula por un circuito para transportar el calor de un sitio a otro y así enfriar máquinas o habitaciones."
-          },
-          "source": {
-            "name": "NASA",
-            "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
-            "alt": "La Estación Espacial Internacional vista desde una nave",
-            "credit": "NASA, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
-            "license": "Dominio público"
-          }
-        },
-        {
-          "id": "musarana-colorado",
-          "section": "Naturaleza y animales",
-          "title": "Descubren una musaraña de 2 gramos, el primer mamífero terrestre nuevo en EE. UU. en 88 años",
-          "text": "Un equipo de la Universidad de Colorado Boulder ha descrito una especie nueva de musaraña, Sorex miipuvuchi, que vive en las montañas de San Juan, en Colorado. Mide unos 7 centímetros y pesa alrededor de 2 gramos, menos que una moneda pequeña. La pista apareció en 2012, con un cráneo que no encajaba con ninguna especie conocida, y han hecho falta más de diez años de análisis para confirmarla. Solo se conocen nueve ejemplares, todos en una franja de montaña entre 2.300 y 2.600 metros de altura. Su nombre viene de una palabra del pueblo ute que significa «pequeño».",
-          "why": "Demuestra que aún quedan especies por descubrir incluso en lugares muy estudiados, y que protegerlas exige primero conocerlas.",
-          "word": {
-            "term": "especie",
-            "definition": "Grupo de seres vivos muy parecidos entre sí que pueden reproducirse entre ellos; describir una especie nueva es demostrar que es distinta de todas las conocidas."
-          },
-          "source": {
-            "name": "Cienradios, con información de la Universidad de Colorado Boulder",
-            "url": "https://ar.cienradios.com/ciencia/descubren-en-estados-unidos-una-musarana-de-2-gramos-el-primer-mamifero-terrestre-nuevo-en-88-anos/"
-          },
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MaskedShrew23.jpg",
-            "alt": "Una musaraña enmascarada, pariente cercana de la especie recién descrita",
-            "credit": "U.S. National Park Service, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:MaskedShrew23.jpg",
-            "license": "Dominio público"
-          }
-        },
-        {
-          "id": "gimnasia-ritmica-balance",
-          "section": "Cultura y deporte",
-          "title": "La gimnasia rítmica española cierra un 2026 de oro y ya mira a Los Ángeles 2028",
-          "text": "La seleccionadora Alejandra Quereda hace balance de un año sobresaliente: el conjunto español ganó tres oros en el Europeo y el oro en el concurso completo del Mundial, y ya tiene asegurada la plaza por equipos para los Juegos Olímpicos de Los Ángeles 2028. El próximo gran objetivo es conseguir también la clasificación de las gimnastas individuales, con el Mundial de Bakú de septiembre de 2027 en el horizonte. Quereda destaca la «limpieza de ejecución»: hacer los ejercicios difíciles sin pequeños fallos.",
-          "why": "Es la primera clasificación olímpica española para Los Ángeles 2028 y llega dos años antes, lo que permite preparar los Juegos con calma.",
-          "word": {
-            "term": "conjunto",
-            "definition": "En gimnasia rítmica, equipo de cinco gimnastas que actúa a la vez con aparatos como pelotas, aros o mazas, de forma sincronizada."
-          },
-          "source": {
-            "name": "Artículo 14, con entrevista de EFE",
-            "url": "https://www.articulo14.es/deportes/alejandra-quereda-no-se-conforma-esperamos-seguir-escribiendo-historia-20261228.html"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg/960px-Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg",
-            "alt": "Exhibición de gimnasia rítmica en Madrid",
-            "credit": "Javier Perez Montes, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg",
-            "license": "CC BY-SA"
-          }
-        },
-        {
-          "id": "danza-locos-fuente-carreteros",
-          "section": "Curiosidad",
-          "title": "Hoy, en un pueblo de Córdoba, bailan los «locos» y un oso para despedir los malos augurios",
-          "text": "Cada 28 de diciembre, Fuente Carreteros, en Córdoba, celebra la Danza de los Locos y el Baile del Oso, tradiciones traídas por colonos centroeuropeos en el siglo XVIII y declaradas Bien de Interés Cultural en 2023. Seis bailarines con trajes de cintas de colores y castañuelas danzan alrededor de la «loquilla», y después un vecino disfrazado de oso recorre la plaza con su domador para espantar las desgracias y las malas cosechas antes del año nuevo. La fiesta empieza a mediodía en la Plaza Real, con pestiños para los visitantes.",
-          "why": "Es un ejemplo de cómo un pueblo pequeño conserva durante siglos una tradición que cuenta su propia historia.",
-          "word": {
-            "term": "augurio",
-            "definition": "Señal que, según las creencias populares, anuncia algo bueno o malo que va a pasar."
-          },
-          "source": {
-            "name": "Andalucía Informa",
-            "url": "https://andaluciainforma.es/actualidad/el-pueblo-de-cordoba-que-celebra-cada-28-de-diciembre-el-baile-del-oso-y-una-tradicion-centenaria/"
-          },
-          "image": {
-            "url": "https://www.juntadeandalucia.es/presidencia/portavoz/resources/files/2023/6/5/1685964482102TCD%20danza_locos_fuente_carreteros.jpg",
-            "alt": "Bailarines de la Danza de los Locos de Fuente Carreteros con trajes de cintas de colores",
-            "credit": "Junta de Andalucía",
-            "creditUrl": "https://www.juntadeandalucia.es/presidencia/portavoz/cultura/183266/JuntadeAndalucia/ConsejodeGobierno",
-            "license": "Imagen institucional"
-          }
-        }
-      ],
       "quiz": [
         {
-          "question": "¿Qué se ha colocado en el suelo de la plaza de las Cortes de Madrid?",
+          "answer": 0,
+          "explanation": "Marca el lugar donde estuvo la estatua de Cervantes entre 1835 y 2009, junto a un código QR con su historia.",
           "options": [
             "La firma de Miguel de Cervantes en latón",
             "Una estrella de cine",
             "Un mapa del Metro"
           ],
-          "answer": 0,
-          "explanation": "Marca el lugar donde estuvo la estatua de Cervantes entre 1835 y 2009, junto a un código QR con su historia."
+          "question": "¿Qué se ha colocado en el suelo de la plaza de las Cortes de Madrid?"
         },
         {
-          "question": "¿Cuánto pesa la nueva musaraña descubierta en Colorado?",
+          "answer": 1,
+          "explanation": "Pesa alrededor de 2 gramos, menos que una moneda pequeña, y mide unos 7 centímetros.",
           "options": [
             "Unos 2 kilos",
             "Unos 2 gramos",
             "Unos 200 gramos"
           ],
-          "answer": 1,
-          "explanation": "Pesa alrededor de 2 gramos, menos que una moneda pequeña, y mide unos 7 centímetros."
+          "question": "¿Cuánto pesa la nueva musaraña descubierta en Colorado?"
         },
         {
-          "question": "¿Qué falta para terminar de reparar la refrigeración de la Estación Espacial?",
+          "answer": 1,
+          "explanation": "La bomba de repuesto ya está instalada y probada; los tubos se conectarán en una tercera caminata espacial.",
           "options": [
             "Cambiar las placas solares",
             "Conectar los cuatro tubos del líquido refrigerante",
             "Pintar la estación"
           ],
-          "answer": 1,
-          "explanation": "La bomba de repuesto ya está instalada y probada; los tubos se conectarán en una tercera caminata espacial."
+          "question": "¿Qué falta para terminar de reparar la refrigeración de la Estación Espacial?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "laboratorio-colores-colmenar",
+          "image": {
+            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
+            "credit": "Asqueladd, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/ayuntamiento/concejalias/familia-mayores-juventud-e-infancia/juventud-e-infancia/fines-de-semana/inscripciones-a-las-actividades-de-navidad-2026"
+          },
+          "text": "Este lunes 28 de diciembre, las actividades de Navidad de Colmenar Viejo incluyen el «Laboratorio de colores», un taller-espectáculo con experimentos que combinan arte y ciencia. Hay un grupo para familias con niños de 3 a 6 años, de 17:15 a 18:15, y otro para niños de 6 a 12 años, de 18:30 a 19:30. El Ayuntamiento avisa de que algunos grupos de las actividades navideñas ya están completos, así que conviene comprobar la inscripción antes de ir.",
+          "title": "Hoy en Colmenar: un laboratorio de colores para mezclar arte y ciencia",
+          "why": "Es un plan cercano para las vacaciones y una forma divertida de ver que la ciencia también sirve para crear colores y efectos sorprendentes.",
+          "word": {
+            "definition": "Prueba que se hace para observar qué ocurre y aprender de ello; si se repite en las mismas condiciones, debería dar un resultado parecido.",
+            "term": "experimento"
+          }
+        },
+        {
+          "id": "plaza-cortes-cervantes",
+          "image": {
+            "alt": "La plaza de las Cortes de Madrid, junto al Congreso de los Diputados",
+            "credit": "Discasto, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Plaza_de_las_Cortes.jpg",
+            "license": "CC BY",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Plaza_de_las_Cortes.jpg/960px-Plaza_de_las_Cortes.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "MadridPress, con información del Ayuntamiento de Madrid",
+            "url": "https://madridpress.com/art/352767/el-ayuntamiento-concluye-las-obras-de-mejora-de-la-accesibilidad-y-la-seguridad-de-la-plaza-de-las-cortes"
+          },
+          "text": "La plaza de las Cortes, junto al Congreso de los Diputados y a la entrada del barrio de las Letras, ha terminado su reforma. Las jardineras provisionales que llevaban allí desde 2010 se han sustituido por un banco corrido de granito que protege el desnivel con la Carrera de San Jerónimo y permite sentarse mirando hacia la plaza. También se han ajardinado los parterres y se ha colocado en el suelo, en latón, la firma de Miguel de Cervantes, justo donde estuvo su estatua entre 1835 y 2009. Un código QR cuenta la historia de la estatua y de la cápsula del tiempo encontrada en las obras de 2009.",
+          "title": "La plaza de las Cortes de Madrid estrena banco de granito y la firma de Cervantes",
+          "why": "La plaza es más accesible y segura para pasear, y de paso se convierte en una pequeña lección de historia y literatura al aire libre.",
+          "word": {
+            "definition": "Caja o recipiente que se entierra con objetos de una época para que personas del futuro los descubran y sepan cómo se vivía entonces.",
+            "term": "cápsula del tiempo"
+          }
+        },
+        {
+          "id": "rey-ronda-consultas-lunes",
+          "image": {
+            "alt": "El rey Felipe VI en un acto oficial",
+            "credit": "Saeima, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
+            "license": "CC BY-SA 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/espana/2026-12-28/el-rey-comienza-la-ronda-de-consultas-sin-acuerdo-cerrado-entre-pp-y-vox.html"
+          },
+          "text": "Felipe VI recibe hoy lunes en el Palacio de la Zarzuela a representantes de seis formaciones políticas, empezando por Cristina Ibarrola, de UPN, y siguiendo con Coalición Canaria, Municipalistas Primero Canarias, el PNV, Compromís y Frente Amplio. Mañana martes será el turno de Vox, el PSOE y el PP. Cinco formaciones han decidido no acudir. Después de escuchar a todos, el Rey propondrá un candidato a la Presidencia del Gobierno, que tendrá que superar la votación de investidura en el Congreso, probablemente a mediados de enero.",
+          "title": "El Rey empieza hoy la ronda de consultas para proponer presidente del Gobierno",
+          "why": "Es el procedimiento que marca la Constitución tras las elecciones del 29 de noviembre: primero se escucha a los partidos y después el Congreso decide.",
+          "word": {
+            "definition": "Reuniones del Rey con los representantes de los partidos para conocer a quién apoya cada uno antes de proponer un candidato a presidente del Gobierno.",
+            "term": "ronda de consultas"
+          }
+        },
+        {
+          "id": "dana-posible-28-29",
+          "image": {
+            "alt": "Montañas nevadas en invierno",
+            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "Meteorología en Red, con datos de la AEMET",
+            "url": "https://www.meteorologiaenred.com/la-aemet-avisa-una-dana-podria-llegar-entre-el-28-y-el-29-de-diciembre-con-lluvias-fuertes-en-el-mediterraneo.html"
+          },
+          "text": "La Agencia Estatal de Meteorología contempla que entre este lunes 28 y el martes 29 podría formarse una DANA, una bolsa de aire frío en altura, con lluvias localmente intensas en el litoral mediterráneo, el entorno del mar de Alborán y el oeste de Andalucía. La propia AEMET advierte de que la previsión aún no está cerrada: pequeños cambios en la posición del aire frío pueden cambiar mucho dónde y cuánto llueve. Hacia Nochevieja podrían llegar nuevos frentes por el norte, con nieve en las cordilleras.",
+          "title": "La AEMET vigila una posible DANA entre hoy y mañana",
+          "why": "Si tu familia viaja estos días, sobre todo por el Mediterráneo o el sur, conviene mirar la previsión actualizada antes de salir.",
+          "word": {
+            "definition": "Depresión aislada en niveles altos: una bolsa de aire frío que se separa de la circulación general y puede dejar lluvias intensas en poco tiempo.",
+            "term": "DANA"
+          }
+        },
+        {
+          "id": "serbia-resultado-estudiantil",
+          "image": {
+            "alt": "El Parlamento de Serbia en Belgrado",
+            "credit": "George M. Groutas, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
+            "license": "CC BY 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "El País, con datos de Reuters",
+            "url": "https://elpais.com/internacional/2026-12-27/el-candidato-de-la-lista-estudiantil-se-impone-de-forma-holgada-en-las-presidenciales-de-serbia-segun-las-primeras-proyecciones.html"
+          },
+          "text": "Radomir Saicic, profesor de Química de 65 años y candidato de la Lista Estudiantil, ganó el domingo las elecciones presidenciales de Serbia con alrededor del 83 % de los votos, según las primeras proyecciones, todavía pendientes de confirmación oficial. La participación fue baja, de poco más de un tercio del censo. El movimiento impulsado por estudiantes ya había ganado las elecciones parlamentarias de octubre. En Serbia, el presidente tiene un papel sobre todo representativo: la mayor parte del poder la tiene el Gobierno, que aún está por formarse.",
+          "title": "Un profesor de Química gana las elecciones presidenciales de Serbia",
+          "why": "Muestra cómo las protestas de estudiantes contra la corrupción han cambiado la política de un país en poco más de un año.",
+          "word": {
+            "definition": "Estimación del resultado de unas elecciones a partir de los votos ya contados o de una muestra; no es todavía el resultado oficial.",
+            "term": "proyección"
+          }
+        },
+        {
+          "id": "cortina-burbujas-plastico",
+          "image": {
+            "alt": "La cortina de burbujas en un canal de Ámsterdam",
+            "credit": "The Great Bubble Barrier, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Bubble_Barrier_Amsterdam.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Bubble_Barrier_Amsterdam.jpg?width=960"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "QuintaEarth",
+            "url": "https://www.quintaearth.com/stories/the-great-bubble-barrier-bubble-barrier"
+          },
+          "text": "En Ámsterdam y en otros lugares de Países Bajos y Portugal funciona una idea sencilla: un tubo con agujeros en el fondo del canal suelta aire y crea una cortina de burbujas. La corriente empuja el plástico hacia la superficie y hacia un punto de recogida en la orilla, mientras los peces y los barcos pueden pasar. En las pruebas, el sistema capturó alrededor del 86 % del material flotante de ensayo, y en Ámsterdam ya se han recogido más de un millón de trozos de plástico. Eso sí, los expertos recuerdan que lo más importante sigue siendo que el plástico no llegue al río.",
+          "title": "Una cortina de burbujas atrapa plástico en los ríos antes de que llegue al mar",
+          "why": "Gran parte del plástico del océano llega por los ríos, así que atraparlo antes, cerca de las ciudades, es más fácil que recogerlo en el mar.",
+          "word": {
+            "definition": "Trozos de plástico muy pequeños, a veces de menos de un milímetro, que pueden dañar a los animales que los tragan.",
+            "term": "microplásticos"
+          }
+        },
+        {
+          "id": "caminata-espacial-completada",
+          "image": {
+            "alt": "La Estación Espacial Internacional vista desde una nave",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+            "license": "Dominio público",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg"
+          },
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "NASA",
+            "url": "https://www.nasa.gov/blogs/spacestation/2026/12/27/spacewalkers-successfully-install-spare-pump-module/"
+          },
+          "text": "Los astronautas Anil Menon, de la NASA, y Joshua Kutryk, de la Agencia Espacial Canadiense, completaron el domingo una caminata espacial de seis horas y nueve minutos fuera de la Estación Espacial Internacional. Consiguieron soltar la conexión que estaba atascada, retirar la bomba averiada del sistema de refrigeración e instalar la de repuesto, cuyos motores se probaron con éxito desde tierra. Aún falta conectar los cuatro tubos por los que circula el líquido refrigerante: eso se hará en una tercera caminata, prevista no antes del martes 29.",
+          "title": "Los astronautas instalan la bomba de repuesto en la Estación Espacial",
+          "why": "La estación necesita deshacerse del calor de sus equipos; reparar el circuito devuelve al sistema su reserva de seguridad.",
+          "word": {
+            "definition": "Líquido o gas que circula por un circuito para transportar el calor de un sitio a otro y así enfriar máquinas o habitaciones.",
+            "term": "refrigerante"
+          }
+        },
+        {
+          "id": "musarana-colorado",
+          "image": {
+            "alt": "Una musaraña enmascarada, pariente cercana de la especie recién descrita",
+            "credit": "U.S. National Park Service, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:MaskedShrew23.jpg",
+            "license": "Dominio público",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/MaskedShrew23.jpg"
+          },
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "Cienradios, con información de la Universidad de Colorado Boulder",
+            "url": "https://ar.cienradios.com/ciencia/descubren-en-estados-unidos-una-musarana-de-2-gramos-el-primer-mamifero-terrestre-nuevo-en-88-anos/"
+          },
+          "text": "Un equipo de la Universidad de Colorado Boulder ha descrito una especie nueva de musaraña, Sorex miipuvuchi, que vive en las montañas de San Juan, en Colorado. Mide unos 7 centímetros y pesa alrededor de 2 gramos, menos que una moneda pequeña. La pista apareció en 2012, con un cráneo que no encajaba con ninguna especie conocida, y han hecho falta más de diez años de análisis para confirmarla. Solo se conocen nueve ejemplares, todos en una franja de montaña entre 2.300 y 2.600 metros de altura. Su nombre viene de una palabra del pueblo ute que significa «pequeño».",
+          "title": "Descubren una musaraña de 2 gramos, el primer mamífero terrestre nuevo en EE. UU. en 88 años",
+          "why": "Demuestra que aún quedan especies por descubrir incluso en lugares muy estudiados, y que protegerlas exige primero conocerlas.",
+          "word": {
+            "definition": "Grupo de seres vivos muy parecidos entre sí que pueden reproducirse entre ellos; describir una especie nueva es demostrar que es distinta de todas las conocidas.",
+            "term": "especie"
+          }
+        },
+        {
+          "id": "gimnasia-ritmica-balance",
+          "image": {
+            "alt": "Exhibición de gimnasia rítmica en Madrid",
+            "credit": "Javier Perez Montes, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg",
+            "license": "CC BY-SA",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg/960px-Madrid-Daoiz_y_Velarde-Exhibicion_Gimnasia_Ritmica_2016_03.jpg"
+          },
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "Artículo 14, con entrevista de EFE",
+            "url": "https://www.articulo14.es/deportes/alejandra-quereda-no-se-conforma-esperamos-seguir-escribiendo-historia-20261228.html"
+          },
+          "text": "La seleccionadora Alejandra Quereda hace balance de un año sobresaliente: el conjunto español ganó tres oros en el Europeo y el oro en el concurso completo del Mundial, y ya tiene asegurada la plaza por equipos para los Juegos Olímpicos de Los Ángeles 2028. El próximo gran objetivo es conseguir también la clasificación de las gimnastas individuales, con el Mundial de Bakú de septiembre de 2027 en el horizonte. Quereda destaca la «limpieza de ejecución»: hacer los ejercicios difíciles sin pequeños fallos.",
+          "title": "La gimnasia rítmica española cierra un 2026 de oro y ya mira a Los Ángeles 2028",
+          "why": "Es la primera clasificación olímpica española para Los Ángeles 2028 y llega dos años antes, lo que permite preparar los Juegos con calma.",
+          "word": {
+            "definition": "En gimnasia rítmica, equipo de cinco gimnastas que actúa a la vez con aparatos como pelotas, aros o mazas, de forma sincronizada.",
+            "term": "conjunto"
+          }
+        },
+        {
+          "id": "danza-locos-fuente-carreteros",
+          "image": {
+            "alt": "Bailarines de la Danza de los Locos de Fuente Carreteros con trajes de cintas de colores",
+            "credit": "Junta de Andalucía",
+            "creditUrl": "https://www.juntadeandalucia.es/presidencia/portavoz/cultura/183266/JuntadeAndalucia/ConsejodeGobierno",
+            "license": "Imagen institucional",
+            "url": "https://www.juntadeandalucia.es/presidencia/portavoz/resources/files/2023/6/5/1685964482102TCD%20danza_locos_fuente_carreteros.jpg"
+          },
+          "section": "Curiosidad",
+          "source": {
+            "name": "Andalucía Informa",
+            "url": "https://andaluciainforma.es/actualidad/el-pueblo-de-cordoba-que-celebra-cada-28-de-diciembre-el-baile-del-oso-y-una-tradicion-centenaria/"
+          },
+          "text": "Cada 28 de diciembre, Fuente Carreteros, en Córdoba, celebra la Danza de los Locos y el Baile del Oso, tradiciones traídas por colonos centroeuropeos en el siglo XVIII y declaradas Bien de Interés Cultural en 2023. Seis bailarines con trajes de cintas de colores y castañuelas danzan alrededor de la «loquilla», y después un vecino disfrazado de oso recorre la plaza con su domador para espantar las desgracias y las malas cosechas antes del año nuevo. La fiesta empieza a mediodía en la Plaza Real, con pestiños para los visitantes.",
+          "title": "Hoy, en un pueblo de Córdoba, bailan los «locos» y un oso para despedir los malos augurios",
+          "why": "Es un ejemplo de cómo un pueblo pequeño conserva durante siglos una tradición que cuenta su propia historia.",
+          "word": {
+            "definition": "Señal que, según las creencias populares, anuncia algo bueno o malo que va a pasar.",
+            "term": "augurio"
+          }
         }
       ],
       "think": "Hoy es el Día de los Santos Inocentes, cuando mucha gente gasta bromas. ¿Dónde está el límite entre una broma divertida y una que puede hacer daño o engañar a mucha gente?"
@@ -811,6 +1069,13 @@
       "stories": [
         {
           "id": "carril-bici-circunvalacion",
+          "image": {
+            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
+            "credit": "Asqueladd, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG"
+          },
           "section": "Cerca de ti",
           "source": {
             "name": "Ayuntamiento de Colmenar Viejo",
@@ -822,17 +1087,17 @@
           "word": {
             "definition": "Que se puede usar en los dos sentidos; en este carril, las bicis podrán ir y volver por el mismo carril.",
             "term": "bidireccional"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Colmenar_Viejo.JPG/960px-Colmenar_Viejo.JPG",
-            "alt": "Vista de Colmenar Viejo con la sierra al fondo",
-            "credit": "Asqueladd, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo.JPG",
-            "license": "CC BY-SA 3.0"
           }
         },
         {
           "id": "linea-6-metro-automatica",
+          "image": {
+            "alt": "Un tren del Metro de Madrid en una estación",
+            "credit": "Pixelillo, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Metro_Callao_en_madrid.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Metro_Callao_en_madrid.jpg/960px-Metro_Callao_en_madrid.jpg"
+          },
           "section": "Cerca de ti",
           "source": {
             "name": "Madrid Press",
@@ -844,17 +1109,17 @@
           "word": {
             "definition": "Puertas de cristal en el borde del andén que solo se abren cuando el tren está parado y alineado con ellas.",
             "term": "puertas de andén"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Metro_Callao_en_madrid.jpg/960px-Metro_Callao_en_madrid.jpg",
-            "alt": "Un tren del Metro de Madrid en una estación",
-            "credit": "Pixelillo, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Metro_Callao_en_madrid.jpg",
-            "license": "CC BY-SA 4.0"
           }
         },
         {
           "id": "rey-ronda-consultas",
+          "image": {
+            "alt": "El rey Felipe VI en un acto oficial",
+            "credit": "Saeima, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
+            "license": "CC BY-SA 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg"
+          },
           "section": "España",
           "source": {
             "name": "En Onda (con EFE y COPE)",
@@ -866,17 +1131,17 @@
           "word": {
             "definition": "Votación en el Congreso en la que los diputados deciden si el candidato propuesto puede ser presidente del Gobierno.",
             "term": "investidura"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg/960px-Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_%28cropped%29-2.jpg",
-            "alt": "El rey Felipe VI en un acto oficial",
-            "credit": "Saeima, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Daiga_Mieri%C5%86a_tiekas_ar_Sp%C4%81nijas_karali_-_53814974005_(cropped)-2.jpg",
-            "license": "CC BY-SA 2.0"
           }
         },
         {
           "id": "frente-frio-domingo",
+          "image": {
+            "alt": "Montañas de los Pirineos cubiertas de nieve",
+            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg"
+          },
           "section": "España",
           "source": {
             "name": "Ecoticias, con datos de la AEMET",
@@ -888,17 +1153,17 @@
           "word": {
             "definition": "Altura a partir de la cual las precipitaciones caen en forma de nieve en vez de lluvia.",
             "term": "cota de nieve"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg/960px-Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania%2C_France%2C_2022_January.jpg",
-            "alt": "Montañas de los Pirineos cubiertas de nieve",
-            "credit": "Ximonic (Simo Räsänen), Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Pyrenees_mountains_of_Hautes-Pyr%C3%A9n%C3%A9es_in_Occitania,_France,_2022_January.jpg",
-            "license": "CC BY-SA 4.0"
           }
         },
         {
           "id": "ucrania-fin-tregua",
+          "image": {
+            "alt": "Vista de Kiev, la capital de Ucrania, junto al río Dniéper",
+            "credit": "Falin, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg/960px-%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg"
+          },
           "section": "Mundo",
           "source": {
             "name": "Reuters",
@@ -910,17 +1175,17 @@
           "word": {
             "definition": "Acuerdo para dejar de combatir durante un tiempo determinado, aunque la guerra todavía no haya terminado.",
             "term": "alto el fuego"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg/960px-%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
-            "alt": "Vista de Kiev, la capital de Ucrania, junto al río Dniéper",
-            "credit": "Falin, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
-            "license": "CC BY-SA 3.0"
           }
         },
         {
           "id": "serbia-elecciones",
+          "image": {
+            "alt": "El Parlamento de Serbia en Belgrado",
+            "credit": "George M. Groutas, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
+            "license": "CC BY 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg"
+          },
           "section": "Mundo",
           "source": {
             "name": "Reuters",
@@ -932,17 +1197,17 @@
           "word": {
             "definition": "Negarse a participar en algo, como unas elecciones, para mostrar desacuerdo.",
             "term": "boicotear"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg/960px-Parliament%2C_Belgrade_-_Aug_22%2C_2021.jpg",
-            "alt": "El Parlamento de Serbia en Belgrado",
-            "credit": "George M. Groutas, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Parliament,_Belgrade_-_Aug_22,_2021.jpg",
-            "license": "CC BY 2.0"
           }
         },
         {
           "id": "caminata-espacial-iss",
+          "image": {
+            "alt": "La Estación Espacial Internacional vista desde una nave",
+            "credit": "NASA, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
+            "license": "Dominio público",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg"
+          },
           "section": "Ciencia y tecnología",
           "source": {
             "name": "NASA",
@@ -954,17 +1219,17 @@
           "word": {
             "definition": "Tener un sistema de reserva preparado para funcionar si el principal se avería.",
             "term": "redundancia"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg/960px-The_station_pictured_from_the_SpaceX_Crew_Dragon_5_%28cropped%29.jpg",
-            "alt": "La Estación Espacial Internacional vista desde una nave",
-            "credit": "NASA, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5_(cropped).jpg",
-            "license": "Dominio público"
           }
         },
         {
           "id": "lewisuchus-argentina",
+          "image": {
+            "alt": "Paisaje de rocas rojizas del Parque Nacional Talampaya, en Argentina",
+            "credit": "Gino Lucas T., Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:TALMLR.jpg",
+            "license": "CC BY 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/TALMLR.jpg/960px-TALMLR.jpg"
+          },
           "section": "Naturaleza y animales",
           "source": {
             "name": "Argentina.gob.ar / CONICET",
@@ -976,17 +1241,17 @@
           "word": {
             "definition": "Algo o alguien que aparece antes que otra cosa y anuncia o prepara su llegada.",
             "term": "precursor"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/TALMLR.jpg/960px-TALMLR.jpg",
-            "alt": "Paisaje de rocas rojizas del Parque Nacional Talampaya, en Argentina",
-            "credit": "Gino Lucas T., Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:TALMLR.jpg",
-            "license": "CC BY 3.0"
           }
         },
         {
           "id": "copa-nadal",
+          "image": {
+            "alt": "Nadadores en la salida de una travesía en aguas abiertas",
+            "credit": "Steven Fruitsmaak, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Weiswampach_triathlon_2007_men_swimming_start.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Weiswampach_triathlon_2007_men_swimming_start.jpg/960px-Weiswampach_triathlon_2007_men_swimming_start.jpg"
+          },
           "section": "Cultura y deporte",
           "source": {
             "name": "AS",
@@ -998,17 +1263,17 @@
           "word": {
             "definition": "Nadar en el mar, un lago o un río, en lugar de hacerlo en una piscina, sin calles ni paredes para impulsarse.",
             "term": "aguas abiertas"
-          },
-          "image": {
-            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Weiswampach_triathlon_2007_men_swimming_start.jpg/960px-Weiswampach_triathlon_2007_men_swimming_start.jpg",
-            "alt": "Nadadores en la salida de una travesía en aguas abiertas",
-            "credit": "Steven Fruitsmaak, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:Weiswampach_triathlon_2007_men_swimming_start.jpg",
-            "license": "CC BY-SA 3.0"
           }
         },
         {
           "id": "lluvia-meteoros-nueva",
+          "image": {
+            "alt": "Estrellas fugaces cruzando el cielo nocturno",
+            "credit": "Juraj Tóth, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:AGOModra_Leonids98.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AGOModra_Leonids98.jpg"
+          },
           "section": "Curiosidad",
           "source": {
             "name": "Central Bureau for Astronomical Telegrams (IAU)",
@@ -1020,13 +1285,6 @@
           "word": {
             "definition": "Destello de luz que se produce cuando un pequeño fragmento de roca o polvo espacial entra en la atmósfera y se calienta. Lo llamamos «estrella fugaz», aunque no es una estrella.",
             "term": "meteoro"
-          },
-          "image": {
-            "url": "https://upload.wikimedia.org/wikipedia/commons/7/7e/AGOModra_Leonids98.jpg",
-            "alt": "Estrellas fugaces cruzando el cielo nocturno",
-            "credit": "Juraj Tóth, Wikimedia Commons",
-            "creditUrl": "https://commons.wikimedia.org/wiki/File:AGOModra_Leonids98.jpg",
-            "license": "CC BY-SA 3.0"
           }
         }
       ],
