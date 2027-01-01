@@ -1,6 +1,264 @@
 {
   "editions": [
     {
+      "date": "2027-01-01",
+      "quiz": [
+        {
+          "answer": 0,
+          "explanation": "El Concierto de Año Nuevo estrena una versión para orquesta de «La leyenda del tiempo», con versos de Federico García Lorca.",
+          "options": [
+            "«La leyenda del tiempo»",
+            "«El Danubio azul»",
+            "«Cumpleaños feliz»"
+          ],
+          "question": "¿Qué canción de Camarón de la Isla sonará hoy en versión sinfónica en Colmenar Viejo?"
+        },
+        {
+          "answer": 1,
+          "explanation": "Son 191, quince más que el año anterior, incluida la primera pareja con nido en Almería en este siglo.",
+          "options": [
+            "50",
+            "191",
+            "1.000"
+          ],
+          "question": "¿Cuántos territorios de cría del águila imperial se han contado en Andalucía en 2026?"
+        },
+        {
+          "answer": 1,
+          "explanation": "La franja de totalidad cruza el estrecho de Gibraltar; en Madrid el eclipse será parcial, con un 86 % del Sol cubierto.",
+          "options": [
+            "En Madrid",
+            "En el sur: Ceuta, Melilla, Cádiz y parte de Málaga, Granada y Almería",
+            "Solo en Canarias"
+          ],
+          "question": "¿Dónde se verá total el eclipse de Sol del 2 de agosto de 2027 en España?"
+        }
+      ],
+      "stories": [
+        {
+          "id": "concierto-ano-nuevo-colmenar-lorca",
+          "image": {
+            "alt": "Una orquesta sinfónica tocando en un auditorio, en una foto de archivo",
+            "credit": "Quincena Musical, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Orquesta_Sinf%C3%B3nica_de_Bamberg_014.jpg",
+            "license": "CC BY 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Orquesta_Sinf%C3%B3nica_de_Bamberg_014.jpg/960px-Orquesta_Sinf%C3%B3nica_de_Bamberg_014.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "Cadena SER Madrid Norte",
+            "url": "https://cadenaser.com/cmadrid/2026/12/31/el-concierto-de-ano-nuevo-de-colmenar-viejo-homenajeara-federico-garcia-lorca-ser-madrid-norte/"
+          },
+          "text": "Esta tarde a las 20:00, la Orquesta Sinfónica Villa de Colmenar Viejo ofrece su Concierto de Año Nuevo en el Auditorio Municipal, ya por quinta vez. Habrá valses y melodías clásicas muy conocidas, como en el famoso concierto de Viena, pero también una sorpresa: el estreno de una versión sinfónica de «La leyenda del tiempo», la canción de Camarón de la Isla con versos del poeta Federico García Lorca. Es un homenaje a la Generación del 27, el grupo de poetas y artistas del que Lorca formaba parte y que este año cumple cien años.",
+          "title": "Colmenar empieza 2027 con un concierto que mezcla Viena, zarzuela y flamenco",
+          "why": "Es una forma de empezar el año con música en tu propio pueblo, y de descubrir que un poema puede convertirse en flamenco y luego en música de orquesta.",
+          "word": {
+            "definition": "Dicho de una orquesta: la que reúne a muchos músicos con instrumentos de cuerda, viento y percusión para tocar música clásica.",
+            "term": "sinfónica"
+          }
+        },
+        {
+          "id": "abono-transporte-2027-colmenar",
+          "image": {
+            "alt": "Un andén de trenes de Cercanías, en una foto de archivo",
+            "credit": "Carel3DS, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Anden_de_Cercanias.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Anden_de_Cercanias.jpg/960px-Anden_de_Cercanias.jpg"
+          },
+          "section": "Cerca de ti",
+          "source": {
+            "name": "La Tribuna de Madrid Norte",
+            "url": "https://latribunademadridnorte.com/abono-transporte-madrid-norte/"
+          },
+          "text": "Desde hoy, los precios del transporte público en el norte de Madrid se quedan como estaban. El abono de 30 días para Colmenar Viejo, que está en la zona B3, sigue costando 49,20 euros, y el Abono Joven para personas de 15 a 25 años continúa a 10 euros. La novedad está en el Metro de la capital: el billete sencillo dentro de la zona A costará siempre 1,50 euros, recorras las estaciones que recorras.",
+          "title": "El abono transporte mantiene su precio en 2027: Colmenar sigue en la zona B3",
+          "why": "Muchas familias de Colmenar usan el tren de Cercanías y el autobús cada día para ir a trabajar o a estudiar, así que saber si el abono sube o no afecta al bolsillo de casa.",
+          "word": {
+            "definition": "Cada una de las áreas en que se divide la región para fijar el precio del transporte: cuanto más lejos de Madrid, más cara es la zona.",
+            "term": "zona tarifaria"
+          }
+        },
+        {
+          "id": "xacobeo-2027-santiago",
+          "image": {
+            "alt": "La catedral de Santiago de Compostela vista desde la plaza del Obradoiro, en una foto de archivo",
+            "credit": "Fernando Pascullo, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Santiago_Cathedral_2021_-_west_panorama.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Santiago_Cathedral_2021_-_west_panorama.jpg/960px-Santiago_Cathedral_2021_-_west_panorama.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "Diario de Santiago",
+            "url": "https://www.diariodesantiago.es/santiago/un-obradoiro-abarrotado-y-el-espectaculo-de-videomapping-dan-la-bienvenida-al-2027-por-todo-lo-alto/"
+          },
+          "text": "Miles de personas recibieron anoche 2027 en la plaza del Obradoiro, en Santiago de Compostela, con un espectáculo de luces y animaciones proyectadas sobre la fachada de la catedral. No era una Nochevieja cualquiera: hoy comienza un Año Santo Compostelano, también llamado Xacobeo, que se celebra cuando el 25 de julio, día del apóstol Santiago, cae en domingo. Durante todo el año se espera que muchos peregrinos recorran el Camino de Santiago hasta llegar a la catedral.",
+          "title": "Santiago de Compostela da la bienvenida a su Año Santo con luces sobre la catedral",
+          "why": "El Camino de Santiago es una de las rutas de peregrinación más famosas del mundo, y en Año Santo pueblos y ciudades de toda España se llenan de caminantes.",
+          "word": {
+            "definition": "Persona que viaja a un lugar sagrado por motivos religiosos, muchas veces andando durante días o semanas.",
+            "term": "peregrino"
+          }
+        },
+        {
+          "id": "calendario-laboral-2027",
+          "image": {
+            "alt": "La Puerta del Sol de Madrid, en una foto de archivo",
+            "credit": "Clarence Chiang, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Puerta_del_Sol_(Madrid)_13.jpg",
+            "license": "CC BY 2.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Puerta_del_Sol_%28Madrid%29_13.jpg/960px-Puerta_del_Sol_%28Madrid%29_13.jpg"
+          },
+          "section": "España",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/economia/2027-01-01/los-unicos-dos-puentes-de-2027-hasta-diciembre-y-el-resto-de-festivos-del-calendario-laboral.html"
+          },
+          "text": "2027 empieza en viernes, y su calendario de días festivos tiene pocas sorpresas agradables para quien espera puentes largos. Después del día de Reyes, el 6 de enero, el siguiente festivo en toda España será el Viernes Santo, el 26 de marzo, porque este año la Semana Santa cae muy pronto. Habrá que esperar hasta el 1 de noviembre y el 6 de diciembre para los fines de semana largos, y el 15 de agosto cae en domingo, así que no dará día libre extra.",
+          "title": "Así queda el calendario de festivos de 2027: pocos puentes y Semana Santa tempranera",
+          "why": "El calendario de festivos decide cuándo hay vacaciones en el cole y cuándo las familias pueden hacer planes o viajes cortos durante el año.",
+          "word": {
+            "definition": "En España, los días libres que se juntan con un fin de semana cuando un festivo cae en lunes o viernes, o cerca de ellos.",
+            "term": "puente"
+          }
+        },
+        {
+          "id": "tregua-ucrania-intercambio-prisioneros",
+          "image": {
+            "alt": "El río Dniéper a su paso por Kiev, capital de Ucrania, en una foto de archivo",
+            "credit": "Dmitry A. Mottl, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Dniepr_river_in_Kyiv_(cropped).jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Dniepr_river_in_Kyiv_%28cropped%29.jpg/960px-Dniepr_river_in_Kyiv_%28cropped%29.jpg"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "CNN en Español",
+            "url": "https://cnnespanol.cnn.com/2026/12/30/mundo/rusia-ataca-ucrania-antes-alto-el-fuego-trax?cid=external-feeds_iluminar_meta"
+          },
+          "text": "La tregua de 48 horas entre Ucrania y Rusia por Año Nuevo parece mantenerse, aunque muchos ucranianos han empezado 2027 sin electricidad por los ataques de los días anteriores. La buena noticia es que ambos países han intercambiado prisioneros: 350 soldados de cada bando han regresado a casa en la última entrega, dentro de un proceso que ya suma miles de personas liberadas desde diciembre. Está prevista otra pausa de los combates del 6 al 8 de enero y nuevas conversaciones de paz durante este mes.",
+          "title": "Ucrania y Rusia mantienen la tregua de Año Nuevo y cientos de soldados vuelven a casa",
+          "why": "La guerra dura ya casi cinco años. Que los soldados prisioneros puedan volver con sus familias y que haya días sin ataques son pequeños pasos que dan esperanza, aunque la paz todavía no ha llegado.",
+          "word": {
+            "definition": "Acuerdo entre dos bandos que están en guerra para dejar de combatir durante un tiempo.",
+            "term": "tregua"
+          }
+        },
+        {
+          "id": "avalancha-cachemira-india",
+          "image": {
+            "alt": "Una aldea de montaña en el Himalaya rodeada de nieve, en una foto de archivo",
+            "credit": "Amareshwara Sainadh, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Kibber_Village.JPG",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Kibber_Village.JPG/960px-Kibber_Village.JPG"
+          },
+          "section": "Mundo",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/internacional/2026-12-31/una-avalancha-causa-decenas-de-muertos-en-cachemira.html"
+          },
+          "text": "En el valle de Gurez, en la región de Cachemira, en el norte de la India, una gran avalancha de nieve ha sepultado casas de una aldea de montaña. Las autoridades temen que hayan muerto al menos 65 personas, aunque el número exacto aún no se conoce porque la zona llevaba una semana aislada por las nevadas más fuertes en décadas, con acumulaciones de más de cuatro metros de nieve en algunos lugares. Equipos de rescate y el Ejército intentan llegar a la aldea pese al frío, con temperaturas de hasta 13 grados bajo cero, y al riesgo de nuevas avalanchas.",
+          "title": "Una avalancha sepulta una aldea del Himalaya y los equipos de rescate buscan entre la nieve",
+          "why": "En las montañas más altas del mundo, la nieve acumulada puede desprenderse de golpe. Avisar a tiempo y evacuar las aldeas en riesgo puede salvar muchas vidas.",
+          "word": {
+            "definition": "Masa de nieve que se desprende de una montaña y baja muy rápido por la ladera, arrastrando todo a su paso.",
+            "term": "avalancha"
+          }
+        },
+        {
+          "id": "pulgar-robotico-cambridge",
+          "image": {
+            "alt": "Un brazo robótico articulado sobre fondo blanco, en una foto de archivo",
+            "credit": "Rama, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:MA-3_Robotic_Manipulator_Arm-IMG_6021-white.jpg",
+            "license": "CC BY-SA 3.0 fr",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/MA-3_Robotic_Manipulator_Arm-IMG_6021-white.jpg/960px-MA-3_Robotic_Manipulator_Arm-IMG_6021-white.jpg"
+          },
+          "section": "Ciencia y tecnología",
+          "source": {
+            "name": "AzulWeb",
+            "url": "https://www.azulweb.net/cambridge-cerebro-pulgar-robotico/"
+          },
+          "text": "Investigadores de la Universidad de Cambridge, en Reino Unido, han probado con 102 personas un pulgar robótico extra que se coloca en el lado contrario de la mano. El aparato no tiene sensores, pero tras una semana de entrenamiento el cerebro de los participantes empezó a representarlo casi como si fuera un dedo más de su cuerpo. El estudio, publicado en la revista Nature Communications, ayuda a entender cómo se adapta el cerebro a las prótesis y a nuevas herramientas.",
+          "title": "Tu cerebro puede aprender a usar un dedo extra: lo demuestra un pulgar robótico",
+          "why": "Si el cerebro puede «adoptar» un dedo artificial, en el futuro las prótesis para personas que han perdido una mano podrían sentirse mucho más naturales.",
+          "word": {
+            "definition": "Pieza artificial que sustituye a una parte del cuerpo que falta, como una mano o una pierna.",
+            "term": "prótesis"
+          }
+        },
+        {
+          "id": "aguila-imperial-andalucia-191",
+          "image": {
+            "alt": "Un águila imperial joven posada, en una foto de archivo",
+            "credit": "José Antonio Lagier Martin, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Aguila_Imperial_Joven_(125891765).jpeg",
+            "license": "CC BY 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Aguila_Imperial_Joven_%28125891765%29.jpeg/960px-Aguila_Imperial_Joven_%28125891765%29.jpeg"
+          },
+          "section": "Naturaleza y animales",
+          "source": {
+            "name": "Junta de Andalucía",
+            "url": "https://www.juntadeandalucia.es/organismos/sostenibilidadymedioambiente/servicios/actualidad/noticias/detalle/702988.html"
+          },
+          "text": "El águila imperial ibérica, una de las rapaces más amenazadas de España, ha alcanzado 191 territorios de nidificación en Andalucía en 2026, quince más que el año anterior. La sorpresa ha llegado en Almería, donde se ha encontrado una pareja con nido por primera vez en este siglo. En total han nacido 191 pollos. A finales de los años setenta quedaban menos de 50 parejas reproductoras en toda la península, así que la recuperación es una gran noticia, aunque la especie sigue en peligro de extinción.",
+          "title": "El águila imperial gana terreno: 191 territorios de cría en Andalucía",
+          "why": "Proteger los nidos, vigilar el campo y corregir los tendidos eléctricos peligrosos funciona: una especie que casi desaparece puede volver poco a poco.",
+          "word": {
+            "definition": "El proceso por el que un ave construye su nido y cría a sus pollos en un lugar.",
+            "term": "nidificación"
+          }
+        },
+        {
+          "id": "marta-garcia-san-silvestre-vallecana",
+          "image": {
+            "alt": "Corredores en una edición anterior de la San Silvestre Vallecana, en una foto de archivo",
+            "credit": "Barcex, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:San_Silvestre_Vallecana_2024_-_241231_173628.jpg",
+            "license": "CC BY-SA 4.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/San_Silvestre_Vallecana_2024_-_241231_173628.jpg/960px-San_Silvestre_Vallecana_2024_-_241231_173628.jpg"
+          },
+          "section": "Cultura y deporte",
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/deportes/2026-12-31/la-san-silvestre-llora-a-sabugueiro-y-celebra-a-marta-garcia-ya-tricampeona-en-vallecas.html"
+          },
+          "text": "Madrid despidió 2026 corriendo: unas 42.000 personas participaron ayer en la San Silvestre Vallecana, la carrera de 10 kilómetros que va desde cerca del estadio Santiago Bernabéu hasta Vallecas. En la prueba internacional, la palentina Marta García ganó por tercer año consecutivo, con un tiempo de 31 minutos y 24 segundos, algo que ninguna mujer había logrado antes en esta carrera. En la masculina venció el francés Jimmy Gressier, campeón del mundo de 10.000 metros. La edición rindió homenaje a Antonio Sabugueiro, el creador de la carrera en 1964.",
+          "title": "Marta García gana su tercera San Silvestre Vallecana seguida y se convierte en la reina de Vallecas",
+          "why": "La San Silvestre mezcla deporte de élite y fiesta popular: miles de personas corren disfrazadas mientras las mejores atletas del mundo compiten en serio.",
+          "word": {
+            "definition": "En deporte, el grupo de deportistas de más alto nivel, los que compiten por ganar las pruebas más importantes.",
+            "term": "élite"
+          }
+        },
+        {
+          "id": "eclipse-total-agosto-2027",
+          "image": {
+            "alt": "Un eclipse total de Sol, con la corona solar brillando alrededor de la Luna, en una foto de archivo",
+            "credit": "Luc Viatour, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Solar_eclips_1999_5.jpg",
+            "license": "CC BY-SA 3.0",
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Solar_eclips_1999_5.jpg/960px-Solar_eclips_1999_5.jpg"
+          },
+          "section": "Curiosidad",
+          "source": {
+            "name": "Instituto Geográfico Nacional",
+            "url": "https://astronomia.ign.es/eclipses-de-sol-y-luna/eclipse-total-sol-de-2-de-agosto-2027"
+          },
+          "text": "Apunta esta fecha: el 2 de agosto de 2027, la Luna tapará por completo el Sol durante unos minutos a media mañana. En España, el eclipse será total en Ceuta, Melilla, casi toda la provincia de Cádiz y partes de Málaga, Granada y Almería, con hasta 4 minutos y 48 segundos de «noche» en pleno día en Ceuta. En Madrid se verá parcial, con alrededor del 86 % del Sol cubierto, y aun así habrá que usar gafas especiales de eclipse para mirarlo sin dañar los ojos. Será uno de los eclipses totales más largos del siglo, y no habrá otro visible desde España hasta 2053.",
+          "title": "2027 traerá un eclipse total de Sol que se verá desde el sur de España",
+          "why": "Un eclipse total es uno de los espectáculos más impresionantes de la naturaleza, y este año la sombra de la Luna pasa justo por nuestro país.",
+          "word": {
+            "definition": "El momento de un eclipse en el que la Luna cubre por completo el disco del Sol y se hace de noche durante unos minutos.",
+            "term": "totalidad"
+          }
+        }
+      ],
+      "think": "Si pudieras elegir un deseo para 2027 para tu pueblo, para España y para el mundo, ¿cuáles serían y por qué?"
+    },
+    {
       "date": "2026-12-31",
       "quiz": [
         {
