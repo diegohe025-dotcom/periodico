@@ -1,6 +1,264 @@
 {
   "editions": [
     {
+      "date": "2027-01-02",
+      "stories": [
+        {
+          "id": "heraldo-real-colmenar-2027",
+          "section": "Cerca de ti",
+          "title": "Hoy llega el Heraldo Real a Colmenar para recoger las cartas",
+          "text": "Esta tarde, a las 17:30, el Heraldo Real estará en la Plaza del Pueblo para recoger las cartas dirigidas a los Reyes Magos y recibir la Llave de la Ciudad. Después, a las 18:00, habrá un coro góspel en Villa Navidad. El lunes 4, Melchor, Gaspar y Baltasar recibirán a los niños en el Auditorio Villa de Colmenar Viejo, y la Cabalgata saldrá el martes 5 a las 17:30 desde el Alto de la Camorcha.",
+          "why": "Es la cuenta atrás oficial para Reyes en tu pueblo: si aún tienes carta, hoy es un buen día para entregarla.",
+          "word": {
+            "term": "heraldo",
+            "definition": "Mensajero que anuncia la llegada de alguien importante; en este caso, prepara la visita de los Reyes Magos."
+          },
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/comunicacion/noticias/colmenar-viejo-es-navidad-2"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Colmenar_Viejo_Plaza_de_Toros.jpg/960px-Colmenar_Viejo_Plaza_de_Toros.jpg",
+            "alt": "La plaza de toros de Colmenar Viejo en un día despejado.",
+            "credit": "Nachosan, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Colmenar_Viejo_Plaza_de_Toros.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "reyes-solidarios-colmenar-60-ninos",
+          "section": "Cerca de ti",
+          "title": "Regalos de Reyes para 60 niños de Colmenar gracias a una campaña solidaria",
+          "text": "El Rotary Club Sierra de Madrid y la ONG Pajes Mágicos han reunido regalos para 60 niños y niñas de Colmenar Viejo, de entre 7 meses y 13 años, de familias con dificultades económicas. El Ayuntamiento los hará llegar a las familias para que los peques los encuentren en casa la mañana del 6 de enero.",
+          "why": "Muestra que la magia de Reyes también depende de vecinos que se organizan para que ningún niño se quede sin regalo.",
+          "word": {
+            "term": "solidaria",
+            "definition": "Que ayuda a otras personas, sobre todo a quienes lo necesitan, sin esperar nada a cambio."
+          },
+          "source": {
+            "name": "Ayuntamiento de Colmenar Viejo",
+            "url": "https://colmenarviejo.com/comunicacion/noticias/la-solidaridad-del-rotary-club-sierra-de-madrid-llevara-la-ilusion-de-los-reyes-magos-a-60-ninos-de-colmenar-viejo"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/6/62/Gifts_xmas.jpg",
+            "alt": "Varios regalos envueltos con papeles de colores y lazos.",
+            "credit": "Kelvin Kay, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Gifts_xmas.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "investidura-feijoo-enero-2027",
+          "section": "España",
+          "title": "España estrena año eligiendo presidente: la investidura será el 12 y 13 de enero",
+          "text": "Tras las elecciones generales del 29 de noviembre, el rey Felipe VI propuso a Alberto Núñez Feijóo, del PP, como candidato a presidente del Gobierno. El 7 de enero Feijóo se reunirá con los grupos del Congreso para escuchar sus propuestas; no ha invitado a EH Bildu, y ERC, Compromís y el BNG han dicho que no acudirán en protesta. El debate y la votación de investidura serán el 12 y 13 de enero.",
+          "why": "De esa votación saldrá el nuevo Gobierno de España, que decidirá sobre educación, sanidad, impuestos y muchas cosas de tu día a día.",
+          "word": {
+            "term": "investidura",
+            "definition": "Votación en el Congreso en la que los diputados deciden si el candidato propuesto puede ser presidente del Gobierno."
+          },
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/espana/2026-12-31/feijoo-iniciara-una-ronda-de-contactos-con-todos-los-grupos-excepto-bildu-desde-el-7-de-enero.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Solemne_apertura_de_la_XIV_Legislatura_04.jpg/960px-Solemne_apertura_de_la_XIV_Legislatura_04.jpg",
+            "alt": "El hemiciclo del Congreso de los Diputados durante una sesión solemne.",
+            "credit": "Pool Moncloa/Fernando Calvo, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Solemne_apertura_de_la_XIV_Legislatura_04.jpg",
+            "license": "Attribution"
+          }
+        },
+        {
+          "id": "tiempo-cabalgatas-reyes-2027",
+          "section": "España",
+          "title": "Las cabalgatas de Reyes, casi sin lluvia: paraguas solo en el norte",
+          "text": "Después de un fin de semana de frentes, viento y nieve en la montaña, el tiempo dará un giro justo para las cabalgatas del 5 de enero. Según la AEMET y los modelos meteorológicos, en casi toda España no lloverá durante los desfiles; la lluvia es más probable en el Cantábrico oriental, el norte de Navarra y el Pirineo, y en Canarias. De día hará suave, con más de 20 grados en puntos del Mediterráneo, pero al caer el sol tocará abrigo, con heladas en el interior.",
+          "why": "Si vas a ver la Cabalgata en Colmenar, lo previsto es tiempo seco: abrigo sí, paraguas probablemente no.",
+          "word": {
+            "term": "anticiclón",
+            "definition": "Zona de altas presiones que suele traer tiempo estable y sin lluvia."
+          },
+          "source": {
+            "name": "tiempo.com",
+            "url": "https://www.tiempo.com/noticias/prediccion/samuel-biener-coincide-con-la-aemet-se-preve-un-cambio-de-tiempo-radical-en-espana-para-las-cabalgatas-de-reyes.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg/960px-18_cabalgatas_de_Reyes%2C_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+            "alt": "Una cabalgata de Reyes Magos recorriendo una calle de Madrid entre el público.",
+            "credit": "Diario de Madrid, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:18_cabalgatas_de_Reyes,_m%C3%BAsica_en_los_balcones_de_la_Plaza_Mayor_y_Chaplin_en_Cineteca_01.jpg",
+            "license": "CC BY 4.0"
+          }
+        },
+        {
+          "id": "ataques-iran-enero-2027",
+          "section": "Mundo",
+          "title": "Estados Unidos e Israel vuelven a atacar Irán e Irán responde con misiles",
+          "text": "Esta madrugada, Estados Unidos e Israel han lanzado nuevos bombardeos sobre Irán, en ciudades como Teherán y Mashhad, diez meses después de que empezara la guerra entre ellos. Irán ha respondido lanzando misiles hacia Israel, que ha cerrado su espacio aéreo y el aeropuerto de Tel Aviv. Los medios iraníes informan de personas muertas y heridas, aunque las cifras todavía no están confirmadas de forma independiente. Varios países de la región dicen haber interceptado misiles.",
+          "why": "Es una escalada grave de una guerra que afecta a millones de personas y puede encarecer la energía en todo el mundo, también en España.",
+          "word": {
+            "term": "escalada",
+            "definition": "Cuando un conflicto se hace más intenso y peligroso, paso a paso."
+          },
+          "source": {
+            "name": "El País",
+            "url": "https://elpais.com/internacional/2027-01-01/se-registran-explosiones-en-teheran-y-en-la-ciudad-irani-de-mashad.html"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Azadi_Tower_%2829358497718%29_%28cropped%29.jpg/960px-Azadi_Tower_%2829358497718%29_%28cropped%29.jpg",
+            "alt": "La torre Azadi de Teherán, capital de Irán, vista desde una plaza.",
+            "credit": "Blondinrikard Fröberg, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Azadi_Tower_(29358497718)_(cropped).jpg",
+            "license": "CC BY 2.0"
+          }
+        },
+        {
+          "id": "fin-tregua-ucrania-rusia-2027",
+          "section": "Mundo",
+          "title": "Termina la tregua de Año Nuevo entre Ucrania y Rusia con acusaciones cruzadas",
+          "text": "La pausa de 48 horas en la guerra de Ucrania terminó el 1 de enero. Ucrania dice que Rusia la violó miles de veces y que murieron seis civiles; Rusia acusa a Ucrania de más de 4.000 violaciones. Ninguna de las dos cuentas se ha podido verificar de forma independiente. Está prevista una tercera pausa de dos días por la Navidad ortodoxa, entre el 6 y el 8 de enero.",
+          "why": "Aunque las treguas son cortas y frágiles, son los únicos respiros para la población y permiten intercambiar prisioneros.",
+          "word": {
+            "term": "tregua",
+            "definition": "Pausa temporal y acordada en una guerra; no es todavía la paz."
+          },
+          "source": {
+            "name": "Nueva Presencia",
+            "url": "https://nuevapresencia.com/rusia-y-ucrania-dan-por-terminada-la-tregua-de-ano-nuevo-con-acusaciones-cruzadas-y-seis-civiles-muertos/"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg/960px-%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+            "alt": "Cúpulas doradas de un monasterio junto al río en Kiev, capital de Ucrania.",
+            "credit": "Falin, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B0%D0%B2%D1%80%D0%B0.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "voyager-1-vuelve-a-hablar",
+          "section": "Ciencia y tecnología",
+          "title": "La Voyager 1 vuelve a enviar datos desde más de 25.000 millones de kilómetros",
+          "text": "La sonda Voyager 1, lanzada en 1977, ha vuelto a enviar datos científicos tras 35 días de silencio. El fallo estaba en los ajustes de su ordenador de a bordo, y los ingenieros de la NASA lo arreglaron enviando órdenes que tardan casi un día en llegar: la sonda está a unos 25.900 millones de kilómetros, ya fuera del Sistema Solar, en el espacio entre las estrellas. Sus instrumentos siguen midiendo el gas y los campos magnéticos de esa región.",
+          "why": "Es el objeto humano más lejano que existe, y casi 50 años después sigue contándonos cómo es el espacio interestelar.",
+          "word": {
+            "term": "interestelar",
+            "definition": "Lo que está entre las estrellas, fuera de la influencia principal del Sol."
+          },
+          "source": {
+            "name": "Aube News",
+            "url": "https://aube.news/es/article/la-sonda-voyager-1-retoma-el-envio-de-datos-cientificos"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Voyager_spacecraft.jpg/960px-Voyager_spacecraft.jpg",
+            "alt": "Ilustración de la sonda Voyager con su gran antena parabólica.",
+            "credit": "NASA/JPL, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Voyager_spacecraft.jpg",
+            "license": "Dominio público"
+          }
+        },
+        {
+          "id": "gatos-monteses-inglaterra-crias",
+          "section": "Naturaleza y animales",
+          "title": "Gatos monteses crían en Inglaterra por primera vez en más de un siglo",
+          "text": "En el bosque de Selwood, en Somerset (Inglaterra), unas cámaras trampa han grabado a una gata montés con tres crías. Es la primera vez en más de cien años que esta especie cría en libertad en Inglaterra, donde desapareció a finales del siglo XIX por la caza y la pérdida de bosques. Todo empezó cuando se soltaron 36 gatos monteses criados en cautividad. Son animales nocturnos y esquivos, distintos del gato doméstico, y están protegidos por la ley.",
+          "why": "Demuestra que una especie desaparecida puede volver si se le devuelve su hábitat y se la deja tranquila.",
+          "word": {
+            "term": "cámara trampa",
+            "definition": "Cámara automática que se activa cuando pasa un animal y lo fotografía sin que haya personas cerca."
+          },
+          "source": {
+            "name": "Notiulti",
+            "url": "https://www.notiulti.com/gata-montes-reproduce-libertad-inglaterra-siglo-segun-guardian/"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Felis_silvestris_Kocka_divok%C3%A1_zoo_cropped.jpg",
+            "alt": "Un gato montés europeo de pelaje atigrado mirando a la cámara.",
+            "credit": "Alena Houšková, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Felis_silvestris_Kocka_divok%C3%A1_zoo_cropped.jpg",
+            "license": "CC BY-SA 3.0"
+          }
+        },
+        {
+          "id": "dakar-2027-portugal-marruecos",
+          "section": "Cultura y deporte",
+          "title": "El Dakar 2027 cambia de escenario: de Portugal a Marruecos, pasando por España",
+          "text": "El rally Dakar no se correrá este año en Arabia Saudí, sino entre Portugal y Marruecos, del 9 al 23 de enero. Saldrá de Portimão, cruzará parte de España en enlace por carretera, atravesará el Mediterráneo en barco y terminará en Marrakech, tras unos 4.341 kilómetros cronometrados. Entre los favoritos hay muchos españoles: Carlos Sainz, Nani Roma, Cristina Gutiérrez y Fernando Alonso, que vuelve al Dakar con Marc Coma de copiloto.",
+          "why": "Es una de las carreras más duras del mundo y este año pasa cerquita: por la península ibérica.",
+          "word": {
+            "term": "vivac",
+            "definition": "Campamento donde duermen y reparan sus vehículos los participantes del Dakar cada noche."
+          },
+          "source": {
+            "name": "MotorTime",
+            "url": "https://www.motortime.es/2027/01/dakar-2027-un-escenario-inesperado-para-un-rally-que-promete-ser-especial/"
+          },
+          "image": {
+            "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Rally_Dakar_2006_9-2.jpg/960px-Rally_Dakar_2006_9-2.jpg",
+            "alt": "Un motorista del rally Dakar avanzando por el desierto.",
+            "credit": "Organización del Dakar, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Rally_Dakar_2006_9-2.jpg",
+            "license": "Dominio público"
+          }
+        },
+        {
+          "id": "perihelio-enero-2027",
+          "section": "Curiosidad",
+          "title": "Esta madrugada la Tierra estará más cerca del Sol… y seguirá haciendo frío",
+          "text": "A las 3:33 de esta madrugada, hora peninsular, la Tierra pasará por el perihelio, el punto de su órbita más cercano al Sol: unos 147,1 millones de kilómetros, unos cinco millones menos que en julio. ¿Por qué entonces es invierno? Porque las estaciones no dependen de la distancia, sino de la inclinación del eje terrestre: ahora el hemisferio norte está inclinado lejos del Sol y recibe sus rayos más de refilón.",
+          "why": "Es un buen ejemplo de que en ciencia la explicación no siempre es la que parece: manda el ángulo, no la distancia.",
+          "word": {
+            "term": "perihelio",
+            "definition": "Punto de la órbita de un planeta en el que está más cerca del Sol."
+          },
+          "source": {
+            "name": "Meteored México",
+            "url": "https://www.meteored.mx/noticias/astronomia/la-tierra-estara-mas-cerca-del-sol-este-2-de-enero-por-que-seguimos-en-invierno-en-el-hemisferio-norte.html"
+          },
+          "image": {
+            "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Afelio_Perihelio_Sol_Tierra.png",
+            "alt": "Esquema de la órbita de la Tierra alrededor del Sol con el perihelio y el afelio marcados.",
+            "credit": "Xosema, Wikimedia Commons",
+            "creditUrl": "https://commons.wikimedia.org/wiki/File:Afelio_Perihelio_Sol_Tierra.png",
+            "license": "CC BY-SA 3.0"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "¿A qué hora y dónde recoge hoy el Heraldo Real las cartas en Colmenar Viejo?",
+          "options": [
+            "A las 17:30 en la Plaza del Pueblo",
+            "A las 12:00 en el Auditorio",
+            "A las 20:00 en Villa Navidad"
+          ],
+          "answer": 0,
+          "explanation": "El Heraldo Real estará a las 17:30 en la Plaza del Pueblo, donde también recibirá la Llave de la Ciudad."
+        },
+        {
+          "question": "¿Cuánto tiempo estuvo la Voyager 1 sin enviar datos científicos?",
+          "options": [
+            "35 días",
+            "35 horas",
+            "35 años"
+          ],
+          "answer": 0,
+          "explanation": "Estuvo 35 días en silencio por un fallo en los ajustes de su ordenador, hasta que la NASA lo corrigió a distancia."
+        },
+        {
+          "question": "Si hoy la Tierra está más cerca del Sol, ¿por qué es invierno en España?",
+          "options": [
+            "Porque el Sol se apaga un poco en enero",
+            "Porque el eje de la Tierra está inclinado y el hemisferio norte recibe los rayos más de refilón",
+            "Porque estamos más lejos de la Luna"
+          ],
+          "answer": 1,
+          "explanation": "Las estaciones dependen de la inclinación del eje terrestre, no de la distancia al Sol."
+        }
+      ],
+      "think": "La Voyager 1 lleva un disco con sonidos e imágenes de la Tierra para quien lo encuentre algún día. Si tu familia pudiera meter tres cosas en una cápsula para dentro de 50 años, ¿cuáles serían y por qué?"
+    },
+    {
       "date": "2027-01-01",
       "quiz": [
         {
